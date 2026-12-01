@@ -1,0 +1,8 @@
+fichas-rpg/
+├── index.html
+├── personagem.html
+├── dados.js
+├── estilo.css
+└── img/
+    ├── joao.jpg
+    └── maria.jpg

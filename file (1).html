@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header><h1>Ficha de Personagem</h1></header>
+  <main>
+    <a href="index.html" class="voltar">← Voltar</a>
+    <div id="ficha"></div>
+  </main>
+
+  <script src="dados.js"></script>
+  <script>
+    const id = new URLSearchParams(location.search).get("id");
+    let achado = null, anoNome = "";
+    anos.forEach(a => a.personagens.forEach(p => {
+      if (p.id === id) { achado = p; anoNome = a.nome; }
+    }));
+
+    const ficha = document.getElementById("ficha");
+    if (!achado) {
+      ficha.innerHTML = "<p>Personagem não encontrado.</p>";
+    } else {
+      document.title = achado.nome;
+      let campos = "";
+      for (const [chave, valor] of Object.entries(achado.ficha)) {
+        campos += `<h3>${chave}</h3><p>${valor}</p>`;
+      }
+      ficha.innerHTML = `
+        <div class="ficha">
+          <img src="${achado.imagem}" alt="${achado.nome}">
+          <div>
+            <h2>${achado.nome}</h2>
+            <p class="ano">${anoNome}</p>
+            ${campos}
+          </div>
+        </div>`;
+    }
+  </script>
+</body>
+</html>

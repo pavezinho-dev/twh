@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fichas do RPG</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header><h1>Fichas dos Personagens</h1></header>
+
+  <nav id="menu-anos"></nav>
+
+  <main>
+    <h2 id="titulo-ano"></h2>
+    <div id="lista" class="lista"></div>
+  </main>
+
+  <script src="dados.js"></script>
+  <script>
+    const menu = document.getElementById("menu-anos");
+    const lista = document.getElementById("lista");
+    const titulo = document.getElementById("titulo-ano");
+
+    function mostrarAno(ano) {
+      titulo.textContent = ano.nome;
+      lista.innerHTML = "";
+      if (ano.personagens.length === 0) {
+        lista.innerHTML = "<p>Nenhum personagem ainda.</p>";
+      }
+      ano.personagens.forEach(p => {
+        lista.innerHTML += `
+          <a class="card" href="personagem.html?id=${p.id}">
+            <img src="${p.imagem}" alt="${p.nome}">
+            <span>${p.nome}</span>
+          </a>`;
+      });
+      document.querySelectorAll("#menu-anos button").forEach(b =>
+        b.classList.toggle("ativo", b.dataset.nome === ano.nome));
+    }
+
+    anos.forEach(ano => {
+      const b = document.createElement("button");
+      b.textContent = ano.nome;
+      b.dataset.nome = ano.nome;
+      b.onclick = () => mostrarAno(ano);
+      menu.appendChild(b);
+    });
+
+    mostrarAno(anos[0]);
+  </script>
+</body>
+</html>

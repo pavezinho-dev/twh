@@ -1,7 +1,25 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: Georgia, serif; background: #1e1a24; color: #eee; }
-header { text-align: center; padding: 24px; background: #2d2438; }
+header { text-align: center; padding: 32px 16px 24px; background: #2d2438; }
 h1 { margin: 0; }
+
+.logo {
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-weight: 900;
+  font-size: 3.5rem;
+  letter-spacing: 8px;
+  color: #c58bff;
+  text-shadow: 0 0 18px rgba(197, 139, 255, .45);
+}
+.lis { font-size: 3rem; margin-left: 6px; }
+.subtitulo {
+  max-width: 640px;
+  margin: 14px auto 0;
+  font-size: .95rem;
+  line-height: 1.5;
+  opacity: .8;
+}
+
 main { max-width: 900px; margin: auto; padding: 20px; }
 
 #menu-anos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 16px; background: #382d46; }
@@ -11,7 +29,7 @@ main { max-width: 900px; margin: auto; padding: 20px; }
 .lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
 .card { display: block; text-align: center; background: #2d2438; border-radius: 8px; padding: 10px; color: #eee; text-decoration: none; transition: transform .2s; }
 .card:hover { transform: translateY(-4px); background: #3a2e4a; }
-.card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; background: #54426b; }
 .card span { display: block; margin-top: 8px; font-weight: bold; }
 
 .voltar { color: #c58bff; text-decoration: none; }
@@ -21,3 +39,8 @@ main { max-width: 900px; margin: auto; padding: 20px; }
 .ficha h3 { color: #c58bff; margin-bottom: 4px; }
 .ficha p { margin-top: 0; line-height: 1.5; }
 .ano { opacity: .7; }
+
+@media (max-width: 500px) {
+  .logo { font-size: 2.4rem; letter-spacing: 4px; }
+  .lis { font-size: 2.1rem; }
+}

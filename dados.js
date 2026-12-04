@@ -5,7 +5,7 @@ const anos = [
       {
         id: "first-siriporn-hwang",
         nome: "First Siriporn Hwang",
-        imagem: "img/first.jpg",
+        imagem: "img/first.png",
         ficha: {
           "Idade": "Escreva aqui",
           "Aparência": "Escreva aqui",

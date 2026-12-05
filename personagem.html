@@ -3,41 +3,116 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ficha</title>
+  <title>Ficha - SCOUT</title>
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cinzel+Decorative:wght@700;900&family=Inter:wght@400;600&display=swap)" rel="stylesheet">
   <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="ficha.css">
 </head>
 <body>
-  <header><h1>Ficha de Personagem</h1></header>
+  <div class="topo">
+    <a href="index.html">SCOUT · CHARACTER ARCHIVE</a>
+    <span>⚜ TWH</span>
+  </div>
+
   <main>
-    <a href="index.html" class="voltar">← Voltar</a>
     <div id="ficha"></div>
   </main>
 
+  <footer>
+    © <span id="ano-atual"></span> SCOUT · Todos os direitos reservados.
+  </footer>
+
   <script src="dados.js"></script>
   <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+
     const id = new URLSearchParams(location.search).get("id");
-    let achado = null, anoNome = "";
-    anos.forEach(a => a.personagens.forEach(p => {
-      if (p.id === id) { achado = p; anoNome = a.nome; }
+    let p = null, anoNome = "";
+    anos.forEach(a => a.personagens.forEach(x => {
+      if (x.id === id) { p = x; anoNome = a.nome; }
     }));
 
     const ficha = document.getElementById("ficha");
-    if (!achado) {
-      ficha.innerHTML = "<p>Personagem não encontrado.</p>";
+    const v = t => t || "—";
+
+    if (!p) {
+      ficha.innerHTML = '<p>Personagem não encontrado. <a class="voltar" href="index.html">← Voltar</a></p>';
     } else {
-      document.title = achado.nome;
-      let campos = "";
-      for (const [chave, valor] of Object.entries(achado.ficha)) {
-        campos += `<h3>${chave}</h3><p>${valor}</p>`;
+      document.title = p.nome + " - SCOUT";
+
+      // Moodboard: sempre 9 quadrados
+      let mood = "";
+      for (let i = 0; i < 9; i++) {
+        const src = (p.moodboard && p.moodboard[i]) || "";
+        mood += `<img src="${src}" alt="" onerror="this.style.visibility='hidden'">`;
       }
-      ficha.innerHTML = `
-        <div class="ficha">
-          <img src="${achado.imagem}" alt="${achado.nome}">
+
+      // Características
+      const dicas = {
+        "Amizade": "Possibilidade de se fazer amizade",
+        "Rivalidade": "Possibilidade de se tornar inimigo/rival",
+        "Romance": "Possibilidade de namorar",
+        "Sexual": "Possibilidade de ir pra cama"
+      };
+      const t = p.tracos || {};
+      const valores = {
+        "Amizade": t.amizade || 0,
+        "Rivalidade": t.rivalidade || 0,
+        "Romance": t.romance || 0,
+        "Sexual": t.sexual || 0
+      };
+      let tracos = "";
+      for (const nome in valores) {
+        tracos += `
           <div>
-            <h2>${achado.nome}</h2>
-            <p class="ano">${anoNome}</p>
-            ${campos}
+            <div class="traco-topo">
+              <span class="traco-nome" data-dica="${dicas[nome]}">${nome}</span>
+              <span>${valores[nome]}%</span>
+            </div>
+            <div class="barra"><div style="width:${valores[nome]}%"></div></div>
+          </div>`;
+      }
+
+      // Lista "ideal para"
+      const ideal = (p.ideal || []).map(i => `<li>${i}</li>`).join("");
+
+      ficha.innerHTML = `
+        <div class="perfil">
+          <div class="coluna-esq">
+            <img class="retrato" src="${p.imagem}" alt="${p.nome}">
+            <div class="moodboard">${mood}</div>
+            <div class="tracos">${tracos}</div>
           </div>
+
+          <div class="coluna-dir">
+            <h1 class="nome-personagem">${p.nome}</h1>
+            <p class="sub-personagem">${v(p.pai)} · ${anoNome}</p>
+
+            <table class="tabela">
+              <tr><th>Data de Nascimento</th><th>Local de Nascimento</th><th>Alinhamento</th></tr>
+              <tr><td>${v(p.nascimento)}</td><td>${v(p.local)}</td><td>${v(p.alinhamento)}</td></tr>
+            </table>
+
+            <table class="tabela">
+              <tr><th>Sexualidade</th><th>Relacionamento</th></tr>
+              <tr><td>${v(p.sexualidade)}</td><td>${v(p.relacionamento)}</td></tr>
+            </table>
+
+            <table class="tabela">
+              <tr><th>Arquétipo</th><th>Estilo de Luta</th><th>Arma</th></tr>
+              <tr><td>${v(p.arquetipo)}</td><td>${v(p.estilo)}</td><td>${v(p.arma)}</td></tr>
+            </table>
+
+            <div class="bloco"><h3>História</h3><p>${v(p.historia)}</p></div>
+            <div class="bloco"><h3>Personalidade</h3><p>${v(p.personalidade)}</p></div>
+          </div>
+        </div>
+
+        <div class="ideal">
+          <h3>Personagem ideal para:</h3>
+          <ul>${ideal || "<li>—</li>"}</ul>
         </div>`;
     }
   </script>

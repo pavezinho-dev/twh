@@ -1,0 +1,141 @@
+/* ===== Cabeçalho pequeno da ficha ===== */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 24px;
+  background: var(--painel);
+  border-bottom: 2px solid var(--destaque);
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--destaque);
+}
+.topo a { color: var(--destaque); text-decoration: none; }
+.topo a:hover { text-decoration: underline; }
+
+/* ===== Layout da ficha ===== */
+.perfil {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.coluna-esq { display: flex; flex-direction: column; gap: 20px; }
+
+.retrato {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+  background: var(--painel);
+}
+
+/* ===== Moodboard 3x3 ===== */
+.moodboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.moodboard img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;
+  background: var(--painel);
+}
+
+/* ===== Características (barras) ===== */
+.tracos { display: flex; flex-direction: column; gap: 14px; }
+.traco-topo {
+  display: flex;
+  justify-content: space-between;
+  font-size: .85rem;
+  margin-bottom: 5px;
+}
+.traco-nome {
+  position: relative;
+  color: var(--destaque);
+  font-weight: 600;
+  cursor: help;
+  border-bottom: 1px dotted var(--destaque);
+}
+.traco-nome::after {
+  content: attr(data-dica);
+  position: absolute;
+  left: 0;
+  bottom: 140%;
+  width: max-content;
+  max-width: 220px;
+  padding: 6px 10px;
+  background: var(--cartao);
+  color: var(--texto);
+  border: 1px solid var(--destaque);
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 400;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+  z-index: 5;
+}
+.traco-nome:hover::after { opacity: 1; }
+.barra { height: 8px; background: var(--painel); border-radius: 4px; overflow: hidden; }
+.barra div { height: 100%; background: var(--destaque); border-radius: 4px; }
+
+/* ===== Coluna direita ===== */
+.nome-personagem {
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-weight: 900;
+  font-size: 2.2rem;
+  color: var(--destaque);
+  margin: 0;
+  line-height: 1.2;
+}
+.sub-personagem { margin: 6px 0 18px; font-size: 1rem; opacity: .8; }
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+  background: var(--painel);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.tabela th, .tabela td { padding: 10px 12px; text-align: left; vertical-align: top; }
+.tabela th {
+  font-size: .75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--destaque);
+  border-bottom: 1px solid var(--cartao);
+}
+.tabela td { font-size: .95rem; }
+
+.bloco {
+  background: var(--painel);
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+.bloco h3 {
+  margin: 0 0 8px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.05rem;
+}
+.bloco p { margin: 0; line-height: 1.7; font-size: .95rem; }
+
+/* ===== Personagem ideal para ===== */
+.ideal { margin-top: 24px; }
+.ideal h3 { font-family: "Cinzel", Georgia, serif; margin-bottom: 8px; }
+.ideal ul { margin: 0; padding-left: 20px; line-height: 1.8; }
+.ideal li::marker { color: var(--destaque); }
+
+@media (max-width: 700px) {
+  .perfil { grid-template-columns: 1fr; }
+  .coluna-esq { max-width: 320px; margin: 0 auto; }
+  .nome-personagem { font-size: 1.7rem; }
+  .topo { padding: 10px 14px; font-size: .85rem; }
+}

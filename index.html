@@ -37,7 +37,7 @@
     const titulo = document.getElementById("titulo-ano");
 
     function mostrarAno(ano) {
-      titulo.textContent = ano.nome;
+      titulo.textContent = "Verão " + ano.nome;
       lista.innerHTML = "";
       if (ano.personagens.length === 0) {
         lista.innerHTML = "<p>Nenhum personagem ainda.</p>";

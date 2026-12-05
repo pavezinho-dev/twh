@@ -34,14 +34,14 @@ const anos = [
         ideal: ["Combate", "Missões", "Resgates", "Atividades Práticas"],
         pasta: "[br.pinterest.com](https://br.pinterest.com/pavepinheiro/first/)",
         galeria: [
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/bc/b0/38/bcb038d1bdd9c14b80139563b9f93141.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/168040629842639014/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/23/46/e3/2346e3378bc3a6353e7b13ccb7eb0968.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1021543127980882052/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/51/d0/dc/51d0dcfc757d01d0589c31409688c086.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/892346113747575120/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/b9/ca/35/b9ca3579eadad29e5f23058c6cd07968.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1129277675353477391/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/1200x/a3/6f/e0/a36fe0abaf1dd678be5caece8f339618.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/837739968203601127/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/ee/f4/6e/eef46e2d147318086bb0001dc56378a2.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/778911698100327009/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/1200x/8d/b4/2c/8db42c7b5d6c8771e0ca232af7603e22.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/933371091501414157/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/7c/ef/aa7cefdaa2ebcf68864b8a6cc64193d1.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1126603663091968252/)" }
+          { img: "https://i.pinimg.com/736x/bc/b0/38/bcb038d1bdd9c14b80139563b9f93141.jpg", link: "https://br.pinterest.com/pin/168040629842639014/" },
+          { img: "https://i.pinimg.com/736x/23/46/e3/2346e3378bc3a6353e7b13ccb7eb0968.jpg", link: "https://br.pinterest.com/pin/1021543127980882052/" },
+          { img: "[https://i.pinimg.com/736x/51/d0/dc/51d0dcfc757d01d0589c31409688c086.jpg", link: "https://br.pinterest.com/pin/892346113747575120/" },
+          { img: "https://i.pinimg.com/736x/b9/ca/35/b9ca3579eadad29e5f23058c6cd07968.jpg", link: "https://br.pinterest.com/pin/1129277675353477391/" },
+          { img: "[https://i.pinimg.com/1200x/a3/6f/e0/a36fe0abaf1dd678be5caece8f339618.jpg", link: "https://br.pinterest.com/pin/837739968203601127/" },
+          { img: "https://i.pinimg.com/736x/ee/f4/6e/eef46e2d147318086bb0001dc56378a2.jpg", link: "https://br.pinterest.com/pin/778911698100327009/" },
+          { img: "https://i.pinimg.com/1200x/8d/b4/2c/8db42c7b5d6c8771e0ca232af7603e22.jpg", link: "https://br.pinterest.com/pin/933371091501414157/" },
+          { img: "https://i.pinimg.com/736x/aa/7c/ef/aa7cefdaa2ebcf68864b8a6cc64193d1.jpg", link: "https://br.pinterest.com/pin/1126603663091968252/" }
         ]
       }
     ]

@@ -90,12 +90,12 @@ const anos = [
           { img: "https://i.pinimg.com/1200x/f3/df/83/f3df83167533aa13ccdddb6bede3d094.jpg", link: "https://br.pinterest.com/pin/614178467978035186/" },
           { img: "https://i.pinimg.com/736x/43/75/fa/4375faf64971bda572f01cf5e60022b9.jpg", link: "https://br.pinterest.com/pin/1085930528925960824/" }
         ]
-      }
-    ]
-  },
+      },
       { id: "personagem-3", nome: "Personagem 3", nivel: 1, imagem: "img/personagem3.jpg" },
       { id: "personagem-4", nome: "Personagem 4", nivel: 1, imagem: "img/personagem4.jpg" }
+    ]
   },
+  
   {
     nome: "2023",
     personagens: [
@@ -119,5 +119,4 @@ const anos = [
       { id: "personagem-12", nome: "Personagem 12", nivel: 1, imagem: "img/personagem12.jpg" }
     ]
   }
-]
-  ];
+];

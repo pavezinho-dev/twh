@@ -31,7 +31,16 @@ const anos = [
 
         tracos: { amizade: 50, rivalidade: 85, romance: 10, sexual: 90 },
 
-        ideal: ["Combate", "Missões", "Resgates", "Atividades Práticas"]
+        ideal: ["Combate", "Missões", "Resgates", "Atividades Práticas"],
+        pasta: "[br.pinterest.com](https://br.pinterest.com/SEU-USUARIO/NOME-DA-PASTA/)",
+        galeria: [
+          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/bb/cc/exemplo1.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1111111111/)" },
+          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/bb/cc/exemplo2.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/2222222222/)" },
+          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/bb/cc/exemplo3.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/3333333333/)" },
+          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/bb/cc/exemplo4.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/4444444444/)" },
+          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/bb/cc/exemplo5.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/5555555555/)" },
+          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/bb/cc/exemplo6.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/6666666666/)" }
+        ]
       }
     ]
   },

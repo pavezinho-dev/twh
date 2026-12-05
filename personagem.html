@@ -50,7 +50,7 @@
       if (p.galeria && p.galeria.length) {
         const fotos = sortear(p.galeria, 4).map(f => `
           <a href="${f.link}" target="_blank" rel="noopener">
-            <img src="${f.img}" alt="Referência" onerror="this.style.visibility='hidden'">
+            <img src="${f.img}" alt="Referência" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">
           </a>`).join("");
         const pasta = p.pasta
           ? `<a class="ver-pasta" href="${p.pasta}" target="_blank" rel="noopener">Ver pasta completa no Pinterest →</a>`

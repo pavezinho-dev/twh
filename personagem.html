@@ -45,9 +45,6 @@
       }
       return copia.slice(0, n);
     }
-
-
-    if (!p) {
             // Galeria aleatória do Pinterest
       let galeria = "";
       if (p.galeria && p.galeria.length) {
@@ -65,6 +62,7 @@
             ${pasta}
           </div>`;
       }
+    if (!p) {
       ficha.innerHTML = '<p>Personagem não encontrado. <a class="voltar" href="index.html">← Voltar</a></p>';
     } else {
       document.title = p.nome + " - SCOUT";

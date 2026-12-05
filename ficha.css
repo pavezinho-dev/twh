@@ -139,3 +139,28 @@
   .nome-personagem { font-size: 1.7rem; }
   .topo { padding: 10px 14px; font-size: .85rem; }
 }
+/* ===== Galeria do Pinterest ===== */
+.galeria-pin { margin-top: 28px; }
+.galeria-pin h3 { font-family: "Cinzel", Georgia, serif; margin-bottom: 10px; }
+.galeria-grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.galeria-grade a { display: block; overflow: hidden; border-radius: 10px; border: 2px solid transparent; transition: border-color .25s; }
+.galeria-grade a:hover { border-color: var(--destaque); }
+.galeria-grade img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  background: var(--painel);
+  transition: transform .25s;
+}
+.galeria-grade a:hover img { transform: scale(1.06); }
+.ver-pasta { display: inline-block; margin-top: 10px; color: var(--destaque); text-decoration: none; font-size: .85rem; }
+.ver-pasta:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .galeria-grade { grid-template-columns: repeat(2, 1fr); }
+}

@@ -12,7 +12,8 @@
 <body>
   <header>
     <h1 class="logo">SCOUT <span class="lis">⚜</span></h1>
-    <p class="subtitulo">Personagens do player SCOUT para o RPG TWH - The Way of Heroes, todos os direitos reservados</p>
+    <p class="arquivo">THE WAY OF HEROES · CHARACTER ARCHIVE</p>
+    <p class="subtitulo">Personagens do player SCOUT para o RPG TWH - The Way of Heroes</p>
   </header>
 
   <nav id="menu-anos"></nav>
@@ -22,8 +23,14 @@
     <div id="lista" class="lista"></div>
   </main>
 
+  <footer>
+    © <span id="ano-atual"></span> SCOUT · Todos os direitos reservados.
+  </footer>
+
   <script src="dados.js"></script>
   <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+
     const menu = document.getElementById("menu-anos");
     const lista = document.getElementById("lista");
     const titulo = document.getElementById("titulo-ano");

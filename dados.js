@@ -6,7 +6,7 @@ const anos = [
         id: "first-siriporn-hwang",
         nome: "First Siriporn Hwang",
         nivel: 5,
-        imagem: "img/first.jpg",
+        imagem: "img/first.png",
 
         pai: "Filho de Bia",
         nascimento: "05/04/2005",

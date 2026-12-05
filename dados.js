@@ -32,16 +32,17 @@ const anos = [
         tracos: { amizade: 50, rivalidade: 85, romance: 10, sexual: 90 },
 
         ideal: ["Combate", "Missões", "Resgates", "Atividades Práticas"],
-        pasta: "[br.pinterest.com](https://br.pinterest.com/pavepinheiro/first/)",
+        pasta: "https://br.pinterest.com/pavepinheiro/first/",
         galeria: [
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/bc/b0/38/bcb038d1bdd9c14b80139563b9f93141.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/168040629842639014/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/23/46/e3/2346e3378bc3a6353e7b13ccb7eb0968.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1021543127980882052/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/51/d0/dc/51d0dcfc757d01d0589c31409688c086.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/892346113747575120/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/b9/ca/35/b9ca3579eadad29e5f23058c6cd07968.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1129277675353477391/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/1200x/a3/6f/e0/a36fe0abaf1dd678be5caece8f339618.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/837739968203601127/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/ee/f4/6e/eef46e2d147318086bb0001dc56378a2.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/778911698100327009/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/1200x/8d/b4/2c/8db42c7b5d6c8771e0ca232af7603e22.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/933371091501414157/)" },
-          { img: "[i.pinimg.com](https://i.pinimg.com/736x/aa/7c/ef/aa7cefdaa2ebcf68864b8a6cc64193d1.jpg)", link: "[br.pinterest.com](https://br.pinterest.com/pin/1126603663091968252/)" }
+          { img: "https://i.pinimg.com/736x/bc/b0/38/bcb038d1bdd9c14b80139563b9f93141.jpg", link: "https://br.pinterest.com/pin/168040629842639014/" },
+          { img: "[https://i.pinimg.com/736x/23/46/e3/2346e3378bc3a6353e7b13ccb7eb0968.jpg", link: "https://br.pinterest.com/pin/1021543127980882052/" },
+          { img: "https://i.pinimg.com/736x/51/d0/dc/51d0dcfc757d01d0589c31409688c086.jpg", link: "https://br.pinterest.com/pin/892346113747575120/" },
+          { img: "https://i.pinimg.com/736x/b9/ca/35/b9ca3579eadad29e5f23058c6cd07968.jpg", link: "(https://br.pinterest.com/pin/1129277675353477391/" },
+          { img: "https://i.pinimg.com/1200x/a3/6f/e0/a36fe0abaf1dd678be5caece8f339618.jpg", link: "https://br.pinterest.com/pin/837739968203601127/" },
+          { img: "https://i.pinimg.com/736x/ee/f4/6e/eef46e2d147318086bb0001dc56378a2.jpg", link: "https://br.pinterest.com/pin/778911698100327009/" },
+          { img: "https://i.pinimg.com/1200x/8d/b4/2c/8db42c7b5d6c8771e0ca232af7603e22.jpg", link: "https://br.pinterest.com/pin/933371091501414157/" },
+          { img: "https://i.pinimg.com/736x/aa/7c/ef/aa7cefdaa2ebcf68864b8a6cc64193d1.jpg", link: "https://br.pinterest.com/pin/1126603663091968252/" },
+          { img: "https://i.pinimg.com/736x/c9/26/ba/c926ba8c08723e6edfd216f349b452c3.jpg", link: "https://br.pinterest.com/pin/1129277675347736571/" }
         ]
       }
     ]
@@ -91,7 +92,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/43/75/fa/4375faf64971bda572f01cf5e60022b9.jpg", link: "https://br.pinterest.com/pin/1085930528925960824/" }
         ]
       },
-      { id: "personagem-3", nome: "Personagem 3", nivel: 1, imagem: "img/personagem3.jpg" },
+      { id: "liam-smith",
+        nome: "Liam Smith",
+        nivel: 4,
+        imagem: "img/liam.jpg",
+
+        pai: "Filho de Dionísio",
+        nascimento: "16/05/2004",
+        local: "Buckholts, Estados Unidos (USA)",
+        alinhamento: "Caótico e Bom",
+
+        sexualidade: "Panssexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Cowboy Dançarino",
+        estilo: "Arcanismo",
+        arma: "Chicote de Vinhas",
+
+        historia: "Nascido em uma típica cidade interiorana do Texas, Liam é fruto de uma festa, literalmente. Sua mãe, Dolly, era uma dançarina da típica Line Dance e se apresentava semanalmente em um bar local com seu grupo e um cantor country. Foi neste bar que Dolly conheceu Dionísio, o deus das festas, apaixonado pelos bares do Texas e pelo Line Dance, acabou engatando um romance com a líder do grupo, Dolly, e dessa rápida relação nasceu o primeiro filho da mulher, Liam. Crescendo em uma residência tipicamente americana, Liam ganhou um padrasto quando tinha 2 anos de idade, e com ele, sua mãe teve mais dois filhos, um casal de gêmeos. Cercado de armas, bandeiras dos Estados Unidos, cerveja e country, Liam despertou um interesse por festas e pelo gênero musical mais famoso do estado logo cedo. Aos 15 anos teve sua primeira experiência em um festival country, quando seu padrasto o levou na parte de trás de uma picape, foi ali que sua paixão aumentou mais ainda, e foi justamente onde sua paixão pela cerveja começou, sua primeira latinha, seu primeiro porre, mesmo que lembre de tudo que aconteceu. Liam é um espírito livre, treina line dance com sua mãe e vive dirigindo a picape do seu padrasto para ir em festas na floresta aos arredores da cidade pra ouvir música country e beber cerveja na parte de trás dos carros.",
+        personalidade: "Liam é um típico festeiro, de início parece um típico good ol' boy, mas adora beber em festas, aproveitá-las até o fim, dançar, cantar e entrar em extase, mostrando que realmente é filho de Dionísio. É extremamente amigável, alegre, brincalhão, e vai com toda certeza brincar e zoar de algo constrangedor que foi feito por um amigo, tratando como diversão e sempre tentando tirar uma risada, as vezes pode ir longe demais, mas aprende com seus erros e se desculpa de imediato, seu ego não é inflado, apesar de adorar receber elogios e se amostrar para quem quiser ver. É um tanto quanto distraído e sua fome por festa e diversão pode acabar atrapalhando um pouco seus objetivos e daqueles que estão com ele, pois pra Liam, tudo pode ser uma festa, até mesmo uma luta contra monstros. Na batalha voce sempre o verá usando vinhas como chicotes para atacar, e usando da bebida para alegrar a batalha e tornar ela, de alguma forma, divertida para ele e seus aliados, pois seu foco sempre vai ser o aproveitamento da festa, não importando seu resultado.",
+
+        moodboard: [
+          "img/liam-mood1.jpg", "img/liam-mood2.jpg", "img/liam-mood3.jpg",
+          "img/liam-mood4.jpg", "img/liam-mood5.jpg", "img/liam-mood6.jpg",
+          "img/liam-mood7.jpg", "img/liam-mood8.jpg", "img/liam-mood9.jpg"
+        ],
+
+        tracos: { amizade: 100, rivalidade: 25, romance: 40, sexual: 80 },
+
+        ideal: ["Eventos", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+        pasta: "https://br.pinterest.com/pavepinheiro/liam/",
+        galeria: [
+          { img: "https://i.pinimg.com/736x/74/39/40/743940095ec6f4b503072012f094f04e.jpg", link: "https://br.pinterest.com/pin/1059260774918572997/" },
+          { img: "https://i.pinimg.com/1200x/44/5c/3f/445c3ff967de5039b64e74831169f4f6.jpg", link: "https://br.pinterest.com/pin/1059260774914344725/" },
+          { img: "https://i.pinimg.com/736x/e3/e8/c5/e3e8c5fc05ac31bb22c520fcb3cc07cf.jpg", link: "https://br.pinterest.com/pin/606226799877738305/" },
+          { img: "https://i.pinimg.com/736x/2a/5c/73/2a5c73ed7561e408cb76b076b28da1f5.jpg", link: "https://br.pinterest.com/pin/1077134435894799888/" },
+          { img: "https://i.pinimg.com/736x/a5/ba/3b/a5ba3bf3c270e3e6f800087761bb9a89.jpg", link: "https://br.pinterest.com/pin/902057000365677772/" },
+          { img: "https://i.pinimg.com/736x/1c/21/4d/1c214de1d79279fe0e90b764f49bbd16.jpg", link: "https://br.pinterest.com/pin/388294799139354752/" },
+          { img: "https://i.pinimg.com/736x/8e/e6/de/8ee6deb4264d1f68a90b098e0afdb362.jpg", link: "https://br.pinterest.com/pin/388294799139433046/" },
+          { img: "https://i.pinimg.com/736x/3f/e2/6e/3fe26e39b1dd2797ce875f534351eea1.jpg", link: "https://br.pinterest.com/pin/638244578483372964/" }
+        ]
+      },
       { id: "personagem-4", nome: "Personagem 4", nivel: 1, imagem: "img/personagem4.jpg" }
     ]
   },

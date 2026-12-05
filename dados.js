@@ -95,7 +95,6 @@ const anos = [
   },
       { id: "personagem-3", nome: "Personagem 3", nivel: 1, imagem: "img/personagem3.jpg" },
       { id: "personagem-4", nome: "Personagem 4", nivel: 1, imagem: "img/personagem4.jpg" }
-    ]
   },
   {
     nome: "2023",
@@ -120,4 +119,5 @@ const anos = [
       { id: "personagem-12", nome: "Personagem 12", nivel: 1, imagem: "img/personagem12.jpg" }
     ]
   }
-];
+]
+  ];

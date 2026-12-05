@@ -32,7 +32,7 @@ const anos = [
         tracos: { amizade: 50, rivalidade: 85, romance: 10, sexual: 90 },
 
         ideal: ["Combate", "Missões", "Resgates", "Atividades Práticas"],
-        pasta: "[br.pinterest.com](https://br.pinterest.com/pavepinheiro/first/)",
+        pasta: "https://br.pinterest.com/pavepinheiro/first/",
         galeria: [
           { img: "https://i.pinimg.com/736x/bc/b0/38/bcb038d1bdd9c14b80139563b9f93141.jpg", link: "https://br.pinterest.com/pin/168040629842639014/" },
           { img: "https://i.pinimg.com/736x/23/46/e3/2346e3378bc3a6353e7b13ccb7eb0968.jpg", link: "https://br.pinterest.com/pin/1021543127980882052/" },

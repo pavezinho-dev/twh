@@ -36,8 +36,35 @@
 
     const ficha = document.getElementById("ficha");
     const v = t => t || "—";
+        // Sorteia n itens da lista, sem repetir
+    function sortear(lista, n) {
+      const copia = [...lista];
+      for (let i = copia.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copia[i], copia[j]] = [copia[j], copia[i]];
+      }
+      return copia.slice(0, n);
+    }
+
 
     if (!p) {
+            // Galeria aleatória do Pinterest
+      let galeria = "";
+      if (p.galeria && p.galeria.length) {
+        const fotos = sortear(p.galeria, 4).map(f => `
+          <a href="${f.link}" target="_blank" rel="noopener">
+            <img src="${f.img}" alt="Referência" onerror="this.style.visibility='hidden'">
+          </a>`).join("");
+        const pasta = p.pasta
+          ? `<a class="ver-pasta" href="${p.pasta}" target="_blank" rel="noopener">Ver pasta completa no Pinterest →</a>`
+          : "";
+        galeria = `
+          <div class="galeria-pin">
+            <h3>Galeria</h3>
+            <div class="galeria-grade">${fotos}</div>
+            ${pasta}
+          </div>`;
+      }
       ficha.innerHTML = '<p>Personagem não encontrado. <a class="voltar" href="index.html">← Voltar</a></p>';
     } else {
       document.title = p.nome + " - SCOUT";
@@ -113,7 +140,8 @@
         <div class="ideal">
           <h3>Personagem ideal para:</h3>
           <ul>${ideal || "<li>—</li>"}</ul>
-        </div>`;
+        </div>
+        ${galeria}`;
     }
   </script>
 </body>

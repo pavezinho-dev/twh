@@ -44,8 +44,11 @@
       ano.personagens.forEach(p => {
         lista.innerHTML += `
           <a class="card" href="personagem.html?id=${p.id}">
-            <img src="${p.imagem}" alt="${p.nome}">
-            <span>${p.nome}</span>
+            <div class="foto">
+              <img src="${p.imagem}" alt="${p.nome}">
+              <div class="faixa">${p.nome}</div>
+            </div>
+            <div class="nivel">Nvl. ${p.nivel}</div>
           </a>`;
       });
       document.querySelectorAll("#menu-anos button").forEach(b =>

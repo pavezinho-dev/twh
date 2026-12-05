@@ -5,7 +5,8 @@ const anos = [
       {
         id: "first-siriporn-hwang",
         nome: "First Siriporn Hwang",
-        imagem: "img/first.png",
+        nivel: 5,
+        imagem: "img/first.jpg",
         ficha: {
           "Idade": "Escreva aqui",
           "Aparência": "Escreva aqui",
@@ -21,6 +22,7 @@ const anos = [
       {
         id: "personagem-2",
         nome: "Personagem 2",
+        nivel: 1,
         imagem: "img/personagem2.jpg",
         ficha: {
           "Idade": "Escreva aqui",
@@ -30,6 +32,7 @@ const anos = [
       {
         id: "personagem-3",
         nome: "Personagem 3",
+        nivel: 1,
         imagem: "img/personagem3.jpg",
         ficha: {
           "Idade": "Escreva aqui",
@@ -39,6 +42,7 @@ const anos = [
       {
         id: "personagem-4",
         nome: "Personagem 4",
+        nivel: 1,
         imagem: "img/personagem4.jpg",
         ficha: {
           "Idade": "Escreva aqui",

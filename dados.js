@@ -262,7 +262,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/5b/39/a4/5b39a4ff3693d58164deb6cb3f100823.jpg", link: "https://br.pinterest.com/pin/662240320229195174/" }
         ]
       },
-      { id: "personagem-7", nome: "Personagem 7", nivel: 1, imagem: "img/personagem7.jpg" }
+      { id: "li-zhen-somchai",
+        nome: "Li Zhen-Somchai",
+        nivel: 3,
+        imagem: "img/li.jpg",
+
+        pai: "Filho de Hipnos",
+        nascimento: "06/09/2007",
+        local: "Chengdu, China (CHN)",
+        alinhamento: "Caótico e Bom",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Sonhador Bêbado",
+        estilo: "Punhos Bêbados - Kung-Fu",
+        arma: "Manopla de Batalha",
+
+        historia: "Filho de um Instrutor de Qi Gong, Li cresceu em um lar calmo, onde a paciência era o assunto principal, e o silêncio era necessário a todo momento. Desde pequeno Li ouviu histórias de como seu pai, Shen, conheceu o mestre dos sonhos e se apaixonou por ele, mas uma coisa que Li não entendia era, como seu pai, um instrutor de um método de meditação que focava no Ki, e era gay, tinha tido ele. Shen sempre dizia que o amor fala mais alto que qualquer biologia, e nunca explicava direito à Li o que realmente tinha acontecido, na verdade nem o próprio Shen sabia como explicar direito. Ainda criança Li se interessou pelo kung fu, mais especificamente pela técnica do Drunken Fist e ainda na adolescência acabou se tornando mestre na técnica. No começo de sua adolescência Li foi diagnosticado com Narcolepsia, mais tarde descobriu que se tratava de um mecanismo de defesa dos seus próprios poderes, ele não era exatamente narcoléptico, ele estava ativando seus poderes sem saber. Isso veio à tona quando conheceu um dos alunos do seu pai, um homem de barbixa longa que se revelou um sátiro e sarou tanto as dúvidas de Li quanto as do seu pai Shen. Tudo isso coincidiu com o fim do mundo, a Noite Eterna, como o sátiro bem colocou. Li, seu pai e o sátiro, tiveram que fugir o mais rápido que puderam da China, juntos embarcaram em um barco clandestino para os Estados Unidos, enfrentaram alguns perigos no mar enquanto o mundo desbava. Li tinha que ir para o outro lado do continente americano, enquanto procurava, com o sátiro, um local seguro para o pai mortal dele.",
+        personalidade: "Li é uma pessoa completamente tranquila, pode-se encontrá-lo meditando ou treinando kung-fu ou o Qi Gong ensinado pelo seu pai. A meditação faz dele uma pessoa calma e quase impossível de se irritar, o que pode acabar irritando os outros, já que Li leva uma vida mais leve, onde os problemas são resolvidos com calma e tranquilidade, sempre depois de uma meditação. Além da calmaria, Li tem um bom humor, gosta de sorrir e fazer os outros sorrirem, sempre gostando de trazer bom humor para os momentos, além de ser um grande colecionador de amizades, adora fazer amigos e chamá-los para meditar ou treinar juntos. Em batalha Li costuma usar do mundo dos sonhos como um meio de atingir seu alvo, se projetando astralmente para tal e deixando seu corpo inerte e dormindo no campo de batalha, mas não desprotegido, já que, mesmo dormindo, o corpo de Li se defende, utilizando dos punhos bêbados, um estilo do kung-fu, para defender-se dos inimigos que tentam atacá-lo.",
+
+        moodboard: [
+          "img/li-mood1.jpg", "img/li-mood2.jpg", "img/li-mood3.jpg",
+          "img/li-mood4.jpg", "img/li-mood5.jpg", "img/li-mood6.jpg",
+          "img/li-mood7.jpg", "img/li-mood8.jpg", "img/li-mood9.jpg"
+        ],
+
+        tracos: { amizade: 100, rivalidade: 10, romance: 70, sexual: 65 },
+
+        ideal: ["Combate", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+        pasta: "https://br.pinterest.com/pavepinheiro/li/",
+        galeria: [
+          { img: "https://i.pinimg.com/736x/f3/e0/c2/f3e0c266f53fdf7ea2e939a3a4f9bbea.jpg", link: "https://br.pinterest.com/pin/856458054157688177/" },
+          { img: "https://i.pinimg.com/1200x/3a/62/c7/3a62c7e2175980d2dabf517b9b77783f.jpg", link: "https://br.pinterest.com/pin/1104085664934772914/" },
+          { img: "https://i.pinimg.com/1200x/2b/66/d9/2b66d9180b6ea0d4dd86a6a195acf0d0.jpg", link: "https://br.pinterest.com/pin/621356079897093377/" },
+          { img: "https://i.pinimg.com/736x/34/4c/07/344c0771e0ccdd5a0b67e1dc171ac985.jpg", link: "https://br.pinterest.com/pin/824581013065829879/" },
+          { img: "https://i.pinimg.com/736x/f6/26/71/f626711141123e43184d1e7843c91b65.jpg", link: "https://br.pinterest.com/pin/624733779603438350/" },
+          { img: "https://i.pinimg.com/1200x/53/d8/fa/53d8fa2a212516a663a6301b3097864b.jpg", link: "https://br.pinterest.com/pin/421016265183775883/" },
+          { img: "https://i.pinimg.com/1200x/90/f9/20/90f920b168021340f1a2e6deb1dc598f.jpg", link: "https://br.pinterest.com/pin/784048616399545742/" },
+          { img: "https://i.pinimg.com/736x/fe/84/99/fe84993e9cd750e891266f0d0f2ea478.jpg", link: "https://br.pinterest.com/pin/680043612531142414/" }
+        ]
+      }
     ]
   },
   {

@@ -133,7 +133,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/3f/e2/6e/3fe26e39b1dd2797ce875f534351eea1.jpg", link: "https://br.pinterest.com/pin/638244578483372964/" }
         ]
       },
-      { id: "personagem-4", nome: "Personagem 4", nivel: 1, imagem: "img/personagem4.jpg" }
+      { id: "eduardo-guntingkamay",
+        nome: "Eduardo Guntingkamay",
+        nivel: 4,
+        imagem: "img/eduardo.jpg",
+
+        pai: "Filho de Hades",
+        nascimento: "25/06/2006",
+        local: "Sagada, Filipinas (PHL)",
+        alinhamento: "Neutro e Bom",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Estranho Gentil",
+        estilo: "Conjuração",
+        arma: "Luvas com Garras",
+
+        historia: "Eduardo nasceu nas Filipinas, em uma vila chamada Sagada, conhecida mundialmente por suas cavernas e cultura ligada à morte, como os rituais funerários. Sua mãe era uma artista, construindo materiais mórbidos para os rituais utilizando madeira e ossos. Foram esses rituais e as mãos artísticas de Mayumi Guntingkamay que chamou a atenção do Deus dos Mortos. O breve romance entre eles fez com que Mayumi engravidasse, mas só descobrisse dela na hora do parto, quando Hades já não estava mais em solo filipino, indo embora com a desculpa de estar ali apenas a trabalho. Eduardo nasceu com Esclerodermia, uma doença autoimune que causou endurecimento da pele das mãos do garoto. Apesar da ausência do pai, Eduardo foi muito bem abraçado pela enorme família da sua mãe. Um dos seus tios, um soldador, fez um projeto para as mãos de Eduardo, de modo que ele pudesse mover seus dedos com mais facilidade, eram luvas com elementos metálicos, o que rendeu até apelidos em sua escola, de modo vexatório. Apesar da deficiência, Eduardo nunca deixou de utilizar suas mãos, e até se tornou um artista, como sua mãe, porém, diferente dela, Eduardo carregava um tipo diferente de arte, uma qe até combinava com seu pai desconhecido, Eduardo sempre gostou de podar arbustos e criar formas neles, bem como fazer buquês, criando desenhos e formas, brincando com as cores das flores, mas também seguiu a esultura, ensinada pela sua mãe. Por conta da sua doença e dado as circunstâncias do desaparecimento do pai, a mãe de Eduardo nunca gostou que seu filho saísse de casa, isolando-o de outros, principalmente por conta do bullying que sofria. Todos da família sentiam que Eduardo tinha algo de diferente, uma aura estranha, mas não ligavam muito, afinal de contas, Sagada sempre foi cercado de energia mórbida devido aos rituais fúnebres, contudo, eles não esperavam um convite surpresa chegar para o garoto. Um professor americano visitou a família, oferecendo uma bolsa de estudos para que Eduardo estudasse Artes nos Estados Unidos, todos pareciam acreditar que se tratava de uma farsa, afinal de contas, Eduardo sempre fazia artes para o local, nunca pra algo grande. Após dias de conversas e provas, o misterioso professor conseguiu a aprovação que queria e assim se iniciou a ida de Eduardo para um novo país, onde descobriria que tudo que nunca fez sentido na sua vida, agora teria uma justificativa.",
+        personalidade: "Por conta da deficiencia em sua pele, que dificulta o movimento das suas mãos e da necessidade das luvas especiais, Eduardo acabou se tornando uma pessoa fechada, calado, tímido, por medo de bullying e de o acharem estranho por ter uma pele mais dura que o normal, além disso, ele evita qualquer contato físico com as pessoas por medo delas sentirem a dureza da sua pele. Eduardo também tem medo de namorar, a sua doença tende a aumentar conforme os anos se não for tratada de forma correta, e ele tem medmo que, mesmo a tratando, sua doença aumente e ele se torne extremamente dependende da pessoa com a qual namorar, e a última coisa que Eduardo quer ser é um peso na vida de alguém. É observador apesar de tudo, sempre no seu cantinho, sentado, usando preto e ouvindo música. É um exímio artista, adora podar árvores, principalmente arbustos, para dar formas a eles, em seu chalé tem uma coleção pequena de bonsais, onde treina suas habilidades de jardinagem, todas tem formatos específicos, como caveira, lápide e etc. Por ser filho de Hades e ter nascido em uma cidade nas filipinas que trata a morte como um momento festivo, Eduardo a trata como uma verdadeira alegoria, a morte não lhe entristece, apenas o faz pensar e ficar curioso em como seria o outro lado, o mundo do seu pai, o mundo onde ele mesmo pode visitar, mas o evita por receio de não ser aceito por Perséfone, a deusa que ele mais tem medo. Por trás de toda essa melancolia e tristeza, tem uma pessoa que aprecia a vida também, gentil, educado e sensível. Em combate gosta de conjurar esqueletos e usá-los para atacar por si, já que não tem tanta habilidade em batalha e suas mãos o impedem de usar armas como lanças, espadas e etc, por isso prefere usar magia através delas, construindo até mesmo uma mão própria para si.",
+
+        moodboard: [
+          "img/eduardo-mood1.jpg", "img/eduardo-mood2.jpg", "img/eduardo-mood3.jpg",
+          "img/eduardo-mood4.jpg", "img/eduardo-mood5.jpg", "img/eduardo-mood6.jpg",
+          "img/eduardo-mood7.jpg", "img/eduardo-mood8.jpg", "img/eduardo-mood9.jpg"
+        ],
+
+        tracos: { amizade: 20, rivalidade: 35, romance: 30, sexual: 15 },
+
+        ideal: ["Suporte", "Eventos", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+        pasta: "https://br.pinterest.com/pavepinheiro/eduardo/",
+        galeria: [
+          { img: "https://i.pinimg.com/736x/be/82/0c/be820c68db4a8838a4e653953d092b99.jpg", link: "https://br.pinterest.com/pin/1059260774915605552/" },
+          { img: "https://i.pinimg.com/1200x/2b/e2/40/2be2408c6367aa3e40c9b5e5d7ef3295.jpg", link: "https://br.pinterest.com/pin/99923685476229453/" },
+          { img: "https://i.pinimg.com/736x/d6/0d/7d/d60d7d5d5ed0d2254214de381708b554.jpg", link: "https://br.pinterest.com/pin/907264287460977595/" },
+          { img: "https://i.pinimg.com/736x/0d/6e/80/0d6e80aa82865385c3e5a4d5b9bfa236.jpg", link: "https://br.pinterest.com/pin/907264287460051228/" },
+          { img: "https://i.pinimg.com/736x/16/87/dd/1687dd5349a23074014d44d83028cf63.jpg", link: "https://br.pinterest.com/pin/1027454102479391330/" },
+          { img: "https://i.pinimg.com/736x/da/63/e7/da63e7a612d965a9622d29501db1ad59.jpg", link: "https://br.pinterest.com/pin/588212401356292193/" },
+          { img: "https://i.pinimg.com/736x/fa/3a/10/fa3a10996cb9dc3f0e0874a4ffe14c22.jpg", link: "https://br.pinterest.com/pin/630363279147030865/" },
+          { img: "https://i.pinimg.com/736x/66/65/ab/6665aba113f26429d792dab30bb96d10.jpg", link: "https://br.pinterest.com/pin/1096556209244322313/" }
+        ]
+      }
     ]
   },
   

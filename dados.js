@@ -221,7 +221,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/99/e4/53/99e453334acccfe87ee0fc0acab788bd.jpg", link: "https://br.pinterest.com/pin/830069775113566848/" }
         ]
       },
-      { id: "personagem-6", nome: "Personagem 6", nivel: 1, imagem: "img/personagem6.jpg" },
+      { id: "hafiz-thanakrit-jun-hao",
+        nome: "Hafiz Thanakrit Jun-Hao",
+        nivel: 3,
+        imagem: "img/hafiz.jpg",
+
+        pai: "Filho de Nyx",
+        nascimento: "12/07/2006",
+        local: "Singapore, Singapura (SGP)",
+        alinhamento: "Neutro",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Observador Silencioso",
+        estilo: "Arcanismo",
+        arma: "Caneta",
+
+        historia: "Hafiz nasceu em um momento conturbado para a sua mãe, ela, uma singapura de nascença, filha de uma malaia e um tailandês, sofria nas mãos de seu atual namorado, um outro singapurense, descendente de chineses, ela era abusada constantemente, agredida e obrigada a fazer tarefas domiciliares mesmo que não fosse casada com o namorado nem morasse na mesma casa. Nur encontrou paz de espírito quando descobriu a bruxaria, e com ela, a devoção à deusa da noite, Nyx. Toda noite, sob o luar, Nur pedia ajuda de sua deusa para se livrar do namorado, pois ela não era capaz de enfrentar ele para um término. Em dado momento, Nur se deparou com o que menos queria, ela estava grávida, e só havia a possibilidade de um pai, Tan Jun-Hao, seu namorado agressivo. Nur não queria dar vida a um filho do homem terrível ao qual, agora, estava destinada a se casar, uma vez que a gravidez acabou sendo descoberta pelos pais de ambos. Um casamento foi arranjado por ambos os avós dos meninos e Nur via sua vida decaindo cada vez mais, sem pais que acreditassem nela e com sogros que passavam pano para as atitudes agressivas do filho. Sua fé começou a abalar, mas na noite do parto, em casa, com uma parteira, Nur percebeu que sua barriga e o nascimento do seu filho era banhado pela luz do luar, que entrava pela janela do seu quarto, ali ela percebeum que seu filho era um presente de sua deusa, era ele quem a salvaria. Nur tentou criar seu filho Hafiz do melhor jeito que podia, ela acabou casando-se com o namorado abusivo, e agora no mesmo tempo, as agressões eram cada vez mais constantes, mesmo com um período de um mês calmo após o casamento e nascimento do filho. Foram anos aguentando as agressões enquanto tentava criar o filho que já criança, ela via uma capacidade única, ela sabia que havia algo de especial no filho, que ele a salvaria do terror que era a vida dela, e isso era verdade. Quando estava com seu filho, Nur esquecia do resto, ela se divertia levando-o para passear, levando-o na escola, nas reuniões de pais e mestres, tudo que era relacionado ao filho ela sentia que a fazia bem. Hafiz cresceu amando sua mãe, mas percebendo que seu pai era diferente, por mais que, inicialmente, ele não fosse abusivo com sua mãe em sua frente, à medida que ele ia envelhecendo, Tan começou a ser mais agressivo não só com a mãe, mas com o suposto filho. A agressividade foi se tornando constante e Hafiz começou a suprimir a personalidade amável dele, passando a confiar menos nos outros, apenas na sua mãe. Tudo mudou quando Hafiz começou a percebeu seus poderes, quando sua familiar apareceu, Mak Inang, uma Python Reticulada Albina, ela guiou Hafiz para ele reconhecer quem era e o que podia fazer. Contudo, Hafiz ainda estava em fase de aprendizado quando seu suposto pai agrediu sua mãe de maneira quase mortal. Ao ver sua mãe entre a vida e a morte, Hafzi perdeu seu controle, vidros de sua casa explodiram, atingindo Tan e a python, ordenada por Hafiz, atacou ele, enrolando-se em seu corpo e quebrando seus ossos com a constrição de uma das maiores cobras do mundo. Hafiz não sabia o que fazer, mas sua mãe, quase morte, encontrou força o suficiente para indicar a senha de um cofre que tinha em seu guarda-roupa. Lá dentro Hafiz encontrou dinheiro, seu passaporte, feito pela sua mãe anos antes, e um diário, que explicava tudo que ele precisava. Nur, havia sido contactada pela sua deusa Nyx, e ela, sem explicar motivos concretos, explicou para a mãe de Hafiz para onde ele deveria ir quando ele se mostrasse quem realmente era. Assim, Hafiz fugiu da polícia, não podia ser preso pela morte do 'pai', e quando percebeu, estava na Europa, seguindo instruções que sua mãe deixou em um diário, sem saber se ela estava viva ou morta.",
+        personalidade: "Não é uma pessoa falante, normalmente não é ele quem inicia conversas, é uma pessoa mais observadora, em seu mundinho, e quase sempre pode ser encontrado desenhando, e é sempre alguém, uma pessoa fazendo alguma tarefa diária no ambiente. Hafiz é fissurado pelo humano, pela anatomia e está sempre desenhando as pessoas ao seu redor, em desenhos realistas em um traço típico de um artista do século 17 e 18. É um típico sad boy, em seu mundinho, sem sorrir muito e carregando traumas que não gosta de compartilhar com os outros para não parecer uma grande vítima. Ao conhecer mais a fundo e passar pela armadura externa social que ele tem, vai conhecer uma pessoa amável e curioso com o mundo em que vive, inteligente e demonstra que observa cada detalhe do ambiente e das pessoas. Em batalha costuma fica mais no suporte e usando da necromancia e da cronomancia para auxiliar aqueles bruxos mais atacantes, Hafiz não vai pra cima de ninguém, prefere usar sua magia para se manter seguro e manter seus aliados igualmente como ele.",
+
+        moodboard: [
+          "img/hafiz-mood1.jpg", "img/hafiz-mood2.jpg", "img/hafiz-mood3.jpg",
+          "img/hafiz-mood4.jpg", "img/hafiz-mood5.jpg", "img/hafiz-mood6.jpg",
+          "img/hafiz-mood7.jpg", "img/hafiz-mood8.jpg", "img/hafiz-mood9.jpg"
+        ],
+
+        tracos: { amizade: 30, rivalidade: 10, romance: 50, sexual: 45 },
+
+        ideal: ["Suporte", "Eventos", "Atividades Práticas", "Aleatório"],
+        pasta: "https://br.pinterest.com/pavepinheiro/hafiz/",
+        galeria: [
+          { img: "https://i.pinimg.com/1200x/de/59/4b/de594b77ae49f6e1b90d9dc9a7c8cc72.jpg", link: "https://br.pinterest.com/pin/611997036858413487/" },
+          { img: "https://i.pinimg.com/1200x/73/cb/c1/73cbc1eab63356aef3f7c62d64f5b6b0.jpg", link: "https://br.pinterest.com/pin/815362707539709146/" },
+          { img: "https://i.pinimg.com/1200x/11/51/d8/1151d8c7cc5d26466d8de0209fad1b5e.jpg", link: "https://br.pinterest.com/pin/569986896593336073/" },
+          { img: "https://i.pinimg.com/1200x/b3/32/e0/b332e05a782b75d779ab0277b8524e61.jpg", link: "https://br.pinterest.com/pin/460352393174868646/" },
+          { img: "https://i.pinimg.com/736x/2b/ef/17/2bef17fb7ee0b515722147e7b122ff80.jpg", link: "https://br.pinterest.com/pin/1079315866929929434/" },
+          { img: "https://i.pinimg.com/1200x/0c/eb/0c/0ceb0c221a752182bcd7c807a69adf7d.jpg", link: "https://br.pinterest.com/pin/720364902933338247/" },
+          { img: "https://i.pinimg.com/1200x/3f/a9/23/3fa923a4070d6b35e27981657ba124dd.jpg", link: "https://br.pinterest.com/pin/1106267095947505823/" },
+          { img: "https://i.pinimg.com/736x/5b/39/a4/5b39a4ff3693d58164deb6cb3f100823.jpg", link: "https://br.pinterest.com/pin/662240320229195174/" }
+        ]
+      },
       { id: "personagem-7", nome: "Personagem 7", nivel: 1, imagem: "img/personagem7.jpg" }
     ]
   },

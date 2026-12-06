@@ -180,7 +180,47 @@ const anos = [
   {
     nome: "2023",
     personagens: [
-      { id: "personagem-5", nome: "Personagem 5", nivel: 1, imagem: "img/personagem5.jpg" },
+      { id: "adrian-blackwing",
+        nome: "Adrian Blackwing",
+        nivel: 4,
+        imagem: "img/adrian.jpg",
+
+        pai: "Filho de Hermes",
+        nascimento: "10/03/1702",
+        local: "Madrid, Espanha (ESP)",
+        alinhamento: "Caótico e Neutro",
+
+        sexualidade: "Panssexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Pirata",
+        estilo: "Espadachim",
+        arma: "Sabre",
+
+        historia: "Adrian nasceu em Madrid, filho de um barbeiro com uma padeira, ao menos era o que se pensava, seu pai nunca soube do caso extraconjugal que sua esposa tinha tido com um deus grego, que ela, também, não sabia se tratar de um. Desde pequeno Adrian sonhava em se tornar um marinheiro, principalmente ao ouvir histórias do 'Novo Mundo', seus pais o incentivaram, e logo cedo entrou para a Companhia das Índias Oidentais, Adrian demonstrou uma boa lábia, não apenas no espanhol, língua predominante no novo mundo, mas também no inglês, falado pela Companhia britânica. Mas ser um marinheiro não era o suficiente para Adrian, ele não conseguia ir para onde realmente queria, o alto-mar, a Companhia o mantinha preso em terra, cuidado do estaleiro onde os navios eram guardados. Foi no estaleiro que ele conheceu o Capitão William Beckett, capitão de um dos navios mais rápidos da Inglaterra, o Coruja do Mar. Em um momento de descontração, Adrian decidiu entrar em um jogo de cartas com o Capitão Beckett, apostando o Coruja do Mar contra a permanência de Adrian na Companhia. Em um jogo que atraiu a atenção de todos presentes no estaleiro, Adrian conseguiu vencer o que parecia impossível, derrotando Beckett em um jogo em que ele era um campeão invicto na Companhia das Índias, e ganhando para si um navio, mas um tiro saiu pela culatra. Achando que seria capitão da Companhia, Adrian recebeu, no dia seguinte, a informação de que não fazia mais parte dela, e que deveria retirar seu navio do estaleiro o mais rápido possível, ou ele seria tomado. Sem tripulação e sozinho, Adrian aprendeu a navegar no alto-mar assim, sem nenhum treinamento. Sua primeira jornada no mar não foi nada bom, Adrian se perdeu, sem um mapa não sabia para onde ir, até receber uma visita. Hermes, o Deus dos Viajantes vinha a seu encontro não apenas para ajudá-lo a se encontrar geograficamente, mas para ajudá-lo a se encontrar como pessoa. O encontro dom Hermes, que assumia a forma de um náufrago, despertou a informação de sua origem, aquele era seu pai, ele não era um marinheiro comum filho de um barbeiro e de uma padeira, ele era um semideus, filho de um deus, e tinha uma missão. Hermes lhe presenteou com uma bússola, para que ele nunca se perdesse, a bússola sempre apontava para onde ele precisava estar. Hermes, antes de ir, sugeriu que Adrian buscasse pessoas como ele, que formasse uma tripulação única, que poderia vencer qualquer outro navio. Assim, Adrian renomeou o Coruja do Mar, agora, ele era o Oricalco Alado, nome dado pelo próprio Hermes, e ali, sua jornada iniciou, em busca de uma tripulação inteira de semideuses, uma jornada que durou anos, com o Blackwing, agora auto denominado pirata, saqueando ilhas e recrutando semideuses perdidos pela Europa, África e, finalmente, o Novo Mundo. Foi no mar do Caribe que Adrian viu o Oricalco Alado, e sua história como capitão pirata, chegar a um fim momentâneo. Transformado em macaco na ilha de Circe, Adrian viveu por mais de 300 anos como atração, cansado e sofrendo nas mãos da Deusa da Feitiçaria, servindo como um verdadeiro macaco de circo. Quando a Noite Eterna veio e a Névoa se dissipou, uma antiga maldição de Circe desapareceu, o Oricalco Dourado, que navegava pelo Mar de Monstros perdido no tempo, despertava novamente e, em uma missão importante, resgatavam seu capitão da Ilha de Circe. De posse de sua bússola e de volta ao seu amado navio, o Capitão Blackwing rumava para fora do Mar de Monstros, indo para o Norte, onde sua bússola informava que ele precisava ir.",
+        personalidade: "Apesar de estar há muito tempo neste novo tempo, Adrian ainda não entendeu muito bem como funciona as coisas, até porque ele só viveu no Acampamento, evita explorar o mundo externo já que se sente seguro dentro do Acampamento e no seu navio ancorado, por isso, não se assuste se ele for agressivo ou preconceituoso, o Blackwing ainda não aprendeu que está em novos tempos, principalmente tempos onde os direitos das mulheres são diferentes. Apesar de um certo preconceito com mulheres, ele as trata bem, apenas pensa que elas devem fazer seus trabalhos como progenitoras, e na limpeza e cozinha, pensamentos retrógrados que guarda consigo dos seus tempos, dificeis de mudar. Adrian odeia várias coisas, entre elas, a nova tecnologia, monstros marinhos, automatos, mas o que ele odeia mais do que todos esses juntos é Circe e suas filhas, é praticamente impossível fazer amizade com ele sendo uma filha de Circe, será necessário muita conversa para isso sequer ser cogitado, e claro, muita briga. Adrian é um pirata da Era de Ouro da Pirataria, então ele gosta de resolver as coisas do modo antigo, em uma batalha, seja de espadas, ou na mão, ou até mesmo no carteado, e não se assuste caso ele roubar, faz parte de sua natureza pirata e de filho de Hermes. Como dito anteriormente, Adrian trata as mulheres como progenitoras, então sexualmente ele quer nada além de engravidá-las para continuar sua geração, já com os homens, ele gosta de usá-los para prazer, mesmo que se torne seu amigo, ele vai querer ter prazer quando sentir tal necessidade. Na batalha Adrian gosta de provocar os adversários e atacar de surpresa, gosta de ter vantagens e joga sujo e não tem vergonha disso, afinal, é um pirata, e pra ele, piratas jogam sujo. Caso sinta que a situação está em um perigo que possa culminar na sua própria morte, ele tenta fugir, mas não sem sua 'tripulação', afinal de contas, ele é um capitão, e um capitão jamais abandona seu navio ou sua tripulação mesmo em uma iminente derrota que deve ser finalizada com fuga para sobrevivencia de todos.",
+
+        moodboard: [
+          "img/adrian-mood1.jpg", "img/adrian-mood2.jpg", "img/adrian-mood3.jpg",
+          "img/adrian-mood4.jpg", "img/adrian-mood5.jpg", "img/adrian-mood6.jpg",
+          "img/adrian-mood7.jpg", "img/adrian-mood8.jpg", "img/adrian-mood9.jpg"
+        ],
+
+        tracos: { amizade: 25, rivalidade: 90, romance: 50, sexual: 65 },
+
+        ideal: ["Eventos", "Atividades Remuneradas", "Aleatório"],
+        pasta: "https://br.pinterest.com/pavepinheiro/adrian/",
+        galeria: [
+          { img: "https://i.pinimg.com/1200x/1c/f0/6a/1cf06a5d8d468472d5b5098baa8cbe1f.jpg", link: "https://br.pinterest.com/pin/687924911878952919/" },
+          { img: "https://i.pinimg.com/736x/7a/50/36/7a5036b97328fb21f395566480b4d63b.jpg", link: "https://br.pinterest.com/pin/982206999992475982/" },
+          { img: "https://i.pinimg.com/736x/5c/22/ba/5c22baf7e75c490eb548e1733ad8a779.jpg", link: "https://br.pinterest.com/pin/637048309833921814/" },
+          { img: "https://i.pinimg.com/736x/a4/c7/1f/a4c71fe1fe8877421989b41c1cc54d80.jpg", link: "https://br.pinterest.com/pin/667799451040308919/" },
+          { img: "https://i.pinimg.com/736x/22/68/41/226841be49e4f269d23eeae83e439aef.jpg", link: "https://br.pinterest.com/pin/598486238017459309/" },
+          { img: "https://i.pinimg.com/736x/f6/e3/53/f6e353171f8d907be4c39c9504a0d86e.jpg", link: "https://br.pinterest.com/pin/678073287682858912/" },
+          { img: "https://i.pinimg.com/736x/4e/69/38/4e69388939001c2a8afbdf47b3640d87.jpg", link: "https://br.pinterest.com/pin/637048309833711450/" },
+          { img: "https://i.pinimg.com/736x/99/e4/53/99e453334acccfe87ee0fc0acab788bd.jpg", link: "https://br.pinterest.com/pin/830069775113566848/" }
+        ]
+      },
       { id: "personagem-6", nome: "Personagem 6", nivel: 1, imagem: "img/personagem6.jpg" },
       { id: "personagem-7", nome: "Personagem 7", nivel: 1, imagem: "img/personagem7.jpg" }
     ]

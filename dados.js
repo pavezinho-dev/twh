@@ -453,7 +453,7 @@ const anos = [
 
         moodboard: [
           "img/maximus-mood1.jpg", "img/maximus-mood2.jpg", "img/maximus-mood3.jpg",
-          "img/maximus-mood4.jpg", "img/maximus-mood5.jpg", "img/maximuso-mood6.jpg",
+          "img/maximus-mood4.jpg", "img/maximus-mood5.jpg", "img/maximus-mood6.jpg",
           "img/maximus-mood7.jpg", "img/maximus-mood8.jpg", "img/maximus-mood9.jpg"
         ],
 

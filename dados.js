@@ -349,7 +349,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/6f/cb/15/6fcb15b6d7ca1b95c7c9b1c571e16fae.jpg", link: "https://br.pinterest.com/pin/590393832425179547/" }
         ]
       },
-      { id: "personagem-9", nome: "Personagem 9", nivel: 1, imagem: "img/personagem9.jpg" },
+      { id: "ri-eun-hye",
+        nome: "Ri Eun-Hye",
+        nivel: 2,
+        imagem: "img/eunhye.jpg",
+
+        pai: "Filho de Hebe",
+        nascimento: "10/12/2008",
+        local: "Pyongyang, Coréia do Norte (PRK)",
+        alinhamento: "Ordeiro e Bom",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Inocente",
+        estilo: "Arcanismo",
+        arma: "Broche/Lapela",
+
+        historia: "Eun-Hye nasceu em uma família abastada na Coréia do Norte, seu pai era um importante homem que comandava uma fábrica de proutos de beleza, cuja família sempre apoiou o governo de Kim Jong-Un. De acordo com a história que seu pai contava, sua mãe fora uma modelo norte-coreana ue estampava propagandas pró-governo e ue se apaixonaram pouco antes dele assumir a fábrica da família. Eun-Hye nasceu com estrabismo, uma condição onde os olhos não se alinham corretamente, no caso de Eun-Hye, apenas um deles. Isso ocasionou em um certo bullying no começo da sua vida escolar, principalmente por estudar em uma escola importante e de elite, onde o próprio Kim Jong-Un tinha estudado. Aprendeu desde cedo a se comportar, a obedecer ao governo e apoiar o governante do seu país, o que o tornou uma pessoa obediente e centrada. Apesar de obediente e gostar do governo, Eun-Hye tinha o sonho de explorar o mundo, de conhecer pessoas fora da Coréia do Norte, mas seu pai sempre foi relutante por conta do governo. Após uma breve reunião com o próprio Kim Jong Un, o pai de Eun-Hye conseguiu a permissão para que o filho saísse do país para estudos, com a promessa de não contar nenhum segredo do governo sob pena de morte. Seu objetivo era ir aos Estados Unidos, mas ir de avião estava fora de cogitação, então, o pai de Eun-Hye enviou o filho de carro com um motorista particular, com dinheiro o suficiente para pagar um barco no estreito de Bering. Tudo ocorreu bem, passou pela fronteira com a permissão do governo, passou pelo norte da Rússia e chegou ao estreito de Bering com um motorista russo, após a troca na fronteira. Contudo, quando estava no meio do mar, a Noite Eterna aconteceu. Com muita dificuldade, Eun-Hye chegou ao Alasca, e já em terra foram atacados, seu motorista perdeu a vida enquanto o norte coreano fugiu à pé. Eun-Hye fugiu por meses, andando a pé, conseguindo carona e usando o seu charme e beleza para conseguir o que precisava, ainda se mostrando aquele garoto obediente, centrado e quieto, mas com mais profundidade decorrente da Noite Eterna ao qual se submeteu até finalmente ser resgatado e enviado ao Acampamento Meio-Sangue, seu verdadeiro destino.",
+        personalidade: "Nascido em um país com um regime autoritário, Eun-Hye acabou sendo regrado pro toda a sua vida, cresceu aprendendo que servir era seu propósito, e é o que deseja, mesmo que seu sonho seja descobrir novas culturas e idiomas, ele coloca as necessidades dos outros a frente das suas. Não consegue ver uma pessoa necessitada sem lhe dar ajuda, deixa de fazer qualquer coisa para si, para poder agradar aos outros, o que o faz sempre disponível para ajudar seus amigos no que quer que precisem, mas assim, acaba deixando de lado os seus próprios desejos e sonhos. Por ter nascido onde nasceu, e ter tido a criação que teve, Eun-Hye acabou se tornando uma pessoa inocente, não percebe maldade nas falas dos outros e é facilmente manipulável. Em batalha, costuma assumir a função de suporte, leva ao campo o que sempre aprendeu, submissão e ajuda, prefere ajudar os mais fortes do que realmente bater, o que não é seu forte, dado seu prote físico magricela e baixo.",
+
+        moodboard: [
+          "img/eunhye-mood1.jpg", "img/eunhye-mood2.jpg", "img/eunhye-mood3.jpg",
+          "img/eunhye-mood4.jpg", "img/eunhye-mood5.jpg", "img/eunhye-mood6.jpg",
+          "img/eunhye-mood7.jpg", "img/eunhye-mood8.jpg", "img/eunhye-mood9.jpg"
+        ],
+
+        tracos: { amizade: 80, rivalidade: 10, romance: 90, sexual: 50 },
+
+        ideal: ["Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+        pasta: "https://br.pinterest.com/pavepinheiro/eun-hye/",
+        galeria: [
+          { img: "https://i.pinimg.com/736x/8d/53/83/8d53839c382e80ada5c679ef5a4e767f.jpg", link: "https://br.pinterest.com/pin/1059260774905094279/" },
+          { img: "https://i.pinimg.com/736x/92/8c/01/928c014857b4ee5d11b3c451c7018b16.jpg", link: "https://br.pinterest.com/pin/801500064971817396/" },
+          { img: "https://i.pinimg.com/736x/e7/ce/c5/e7cec541ca136a30183b07b8f1af345c.jpg", link: "https://br.pinterest.com/pin/1001136192174350693/" },
+          { img: "https://i.pinimg.com/736x/c7/f8/ce/c7f8ce3206faccefc04a24ba8d401275.jpg", link: "https://br.pinterest.com/pin/447615650488670251/" },
+          { img: "https://i.pinimg.com/736x/c6/ca/85/c6ca859874de038cc36e8796768b43cb.jpg", link: "https://br.pinterest.com/pin/447615650488697797/" },
+          { img: "https://i.pinimg.com/736x/9c/a9/87/9ca98782f8e7077774da5d2b4c449158.jpg", link: "https://br.pinterest.com/pin/952863233675833794/" },
+          { img: "https://i.pinimg.com/736x/92/af/c6/92afc612be8978c0eba989bcbf59ec34.jpg", link: "https://br.pinterest.com/pin/803400021068189132/" },
+          { img: "https://i.pinimg.com/736x/e9/ce/b2/e9ceb24defaec9e4d65e8c1b01fc3b27.jpg", link: "https://br.pinterest.com/pin/964755551441825473/" }
+        ]
+      },
       { id: "personagem-10", nome: "Personagem 10", nivel: 1, imagem: "img/personagem10.jpg" },
       { id: "personagem-11", nome: "Personagem 11", nivel: 1, imagem: "img/personagem11.jpg" }
     ]

@@ -390,7 +390,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/e9/ce/b2/e9ceb24defaec9e4d65e8c1b01fc3b27.jpg", link: "https://br.pinterest.com/pin/964755551441825473/" }
         ]
       },
-      { id: "personagem-10", nome: "Personagem 10", nivel: 1, imagem: "img/personagem10.jpg" },
+      { id: "icaro-nascimento",
+        nome: "Ícaro Nascimento",
+        nivel: 2,
+        imagem: "img/icaro.jpg",
+
+        pai: "Filho de Eos",
+        nascimento: "21/03/2008",
+        local: "Pato Branco, Brasil (BRA)",
+        alinhamento: "Caótico e Bom",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Contador de Histórias",
+        estilo: "Arcanismo",
+        arma: "Anel",
+
+        historia: "Nascido em Pato Branco, no Sudoeste do estado do Paraná, no Brasil, nasceu no amanhecer do dia 21 de Março, filho de uma empregada doméstica e um porteiro, foi concedido por Eos ao casal pela fidelidade de ambos pela alvorada, uma vez que o casal sempre a utilizou em seus momentos românticos. Ícaro sempre foi visto como um milagre, já que sua mãe, Alessandra, tinha a síndrome do ovário policísticos, e por isso, não conseguia engravidar facilmente. Eos concedeu Ícaro ao casal, um filho de ambos com a Deusa da Alvorada, que tanto presenciou o romance de Alessandra e Miguel. Ícaro nasceu em uma família grande, com muitos tios e primos, e nunca foi o favorito de seus avós, muito por conta da forma como agia, rebelde, fora do comum, sempre com uma resposta na ponta da língua e criando uma história diferente para poder entrar em conversas ou sair delas. Quando a Noite Eterna chegou, Pato Branco esfriou, e a família Nascimento decidiu mudar-se para São Paulo, onde passaram a viver o mundo na casa de pessoas ricas, trabalhando para elas Em São Paulo, conheceu um sátiro desesperado, que recrutava pessoas como Ícaro, semideuses que ainda não sabiam que ainda não sabiam da existência do outro mundo e não entendiam o que estava acontecendo com o mundo entrando em uma noite eterna. Junto do sátiro, Ícaro saiu do Brasil em uma motocicleta, rumo aos Estados Unidos, atravessando fronteiras como se fossem ruas normais.",
+        personalidade: "Ícaro é o alívio comico de qualquer grupo, sempre trazendo alguma piada, zombando de alguém que não faz parte do círculo e claro, contando alguma história que muitas vezes parece absurda demais para ser verdade, e sempre envolvendo os mesmos personagens com nomes estranhamente rimados. Não que Ícaro seja um mentiroso, mas ele gosta de exagerar nas histórias, e algumas vezes pode estar apenas escondendo os nomes verdadeiros delas, afinal de contas, ele gosta mesmo de contar as histórias dos outros. Divertido, alegra e brincalhão, Ícaro gosta de tornar qualquer ambiente em diversão, brigas sempre são resolvidas com uma piada feita por ele, e essa briga pode acabar ou com as pessoas rindo, ou com raiva do próprio Ícaro. De vez em quando perde a mão nas piadas, e brinca com o que não devia, dando a ele uma espécie de sinceridade despreocupada, podendo falar a verdade, que as vezes até precisam ouvir, mas nunca na hora ou lugar certo. Um segredo nunca está guardado completamente com ele, uma hora ou outra ele te usará de exemplo, mas claro, mudando seu nome para deixar a história mais engraçada, os que sabem, vão perceber na hora que ele está contando um segredo. Se deixar, Ícaro fica horas falanfo e falando, de diversos assuntos, desde os que tem propriedade até aqueles que ele nem sabe o que está falando, mas comenta só pra não deixar o ambiente silencioso, isso é horrível pra ele. Na batalha Ícaro não fica perto, gosta de ficar perambulando pelo campo, fugindo e usando seus poderes e piadas para zombar do inimigo e faze-lo perder o controle e fazer, assim, com que sua equipe vença, ele é perfeito para desetruturar os inimigos mental e psicologicamente.",
+
+        moodboard: [
+          "img/icaro-mood1.jpg", "img/icaro-mood2.jpg", "img/icaro-mood3.jpg",
+          "img/icaro-mood4.jpg", "img/icaro-mood5.jpg", "img/icaro-mood6.jpg",
+          "img/icaro-mood7.jpg", "img/icaro-mood8.jpg", "img/icaro-mood9.jpg"
+        ],
+
+        tracos: { amizade: 85, rivalidade: 50, romance: 55, sexual: 75 },
+
+        ideal: ["Missções", "Eventos", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+        pasta: "https://br.pinterest.com/pavepinheiro/ícaro/",
+        galeria: [
+          { img: "https://i.pinimg.com/736x/9a/cc/ed/9acced4876a38e692de4b3e769e4f38b.jpg", link: "https://br.pinterest.com/pin/985373593490549140/" },
+          { img: "https://i.pinimg.com/736x/22/64/10/226410a0a8b58cfc2a41a12fb6d13f9a.jpg", link: "https://br.pinterest.com/pin/710865122474744626/" },
+          { img: "https://i.pinimg.com/736x/d5/03/15/d50315423624ec490cf157aee6ed58a0.jpg", link: "https://br.pinterest.com/pin/808185095671482969/" },
+          { img: "https://i.pinimg.com/1200x/16/89/f8/1689f8ff12dfcadc8551254419ddd7ce.jpg", link: "https://br.pinterest.com/pin/735564551678870181/" },
+          { img: "https://i.pinimg.com/736x/19/80/de/1980dea45172091d0259033c7735c281.jpg", link: "https://br.pinterest.com/pin/1138425612081515954/" },
+          { img: "https://i.pinimg.com/1200x/61/07/7c/61077c629bae06c48a67162f715eb864.jpg", link: "https://br.pinterest.com/pin/411586853470762592/" },
+          { img: "https://i.pinimg.com/736x/cd/4c/51/cd4c5102d3ab5f0e8c765bc8bd67865d.jpg", link: "https://br.pinterest.com/pin/985373593495679691/" },
+          { img: "https://i.pinimg.com/736x/6c/93/93/6c9393cea4c6ce8db8e6da7ce8ebd68d.jpg", link: "https://br.pinterest.com/pin/687361961932315412/" }
+        ]
+      },
       { id: "personagem-11", nome: "Personagem 11", nivel: 1, imagem: "img/personagem11.jpg" }
     ]
   },

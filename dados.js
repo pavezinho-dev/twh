@@ -477,7 +477,47 @@ const anos = [
   {
     nome: "2025",
     personagens: [
-      { id: "personagem-12", nome: "Personagem 12", nivel: 1, imagem: "img/personagem12.jpg" }
+      { id: "arthur-frederick-poirot",
+        nome: "Arthur Frederick Poirot",
+        nivel: 1,
+        imagem: "img/arthur.jpg",
+
+        pai: "Filho de Atena",
+        nascimento: "29/12/2009",
+        local: "Bruxelas, Bélgica (BEL)",
+        alinhamento: "Ordeiro e Neutro",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Detetive",
+        estilo: "HEMA",
+        arma: "Espada",
+
+        historia: "Filho de um aristocrata belga, empresário do ramo de armas, Arthur é o filho mais novo de outros 3. Cresceu na alta sociedade da Bélgica, onde seu pai sempre atuou, uma vez que sua família fez parte da nobreza belga no passado, em uma mansão enorme nos arredores de Bruxelas, protegido pela mais alta tecnologia e por seguranças fortemente armados, local que a família se protegeu durante a Noite Eterna. Arthur nunca entendeu o ramo da empresa do seu pai, seu irmão mais velho, Marion sempre foi mais interessado, Arthur preferia os livros, sempre brincando de detetive e investigando até mesmo os crimes que via nos jornais antes da Noite Eterna. A mulher que sempre acreditou ser sua mãe, Lorraine, tratava Arthur como um futuro promissor, ela sempre inventivava as curiosidades do garoto, enquanto seu pai tentava coagí-lo a seguir o caminho armamentista, mesmo que isso foi mais de interesse de Marion. Durante a Noite Eterna, seguro na mansão, junto de seus sócios e outros membros da aristocracia belga, Arthur ganhou alguns amigos de idade parecida, mas manteve-se fiel a quem é, mesmo com a superioridade burguesa de todos os presentes. O pequeno Poirot nunca entendeu o que atacava os muros do terreno da mansão da família, e decidiu investigar. Sua investigação deu resultado em uma cena que jamais esqueceria. Um dos seguranças da mansão não utilizava armas comuns, ao invés disso ele usava uma alabarda brilhante e matava monstros que ele sempre acreditou ser mitos contados pela sua mãe. A descoberta deixou Arthur abalado, era um novo mundo que nunca imaginou conhecer. Ele tentou alertar todos na mansão sobre monstros invadindo a mansão, mas ninguém deu ouvidos para ele, na verdade, todos pareciam já saber, com exceção dos menores de idade. A atenção dos burgueses só foi para Arthur quando Atena o reclamou. A confusão foi garantida, nem todos sabiam do que aquilo se tratavam, mas seu pai era o mais nervoso com o momento. Arthur ouvia tudo por um sistema de espionagem que criou, ouvindo através da parede. Lorraine nunca foi sua mãe, mas sim a Deusa da Sabedoria Atena, ele era um mortal que via através da névoa, como seu pai, e sempre esteve nos dois mundos, no real, e no mitológico, em um vendia armas de fogo, no outro armas dos mais diversos tipos de metais que Arthur nunca nem tinha ouvido falar. Marion, seu irmão, era um mortal que não tinha a capacidade de ver através da névoa, e por isso ele queria Arthur no comando de sua empresa. À contragosto, seu pai o enviou aos Estados Unidos assim que a Noite Eterna finalizou, em um jato particular, para que ele treinasse no único local que Atena sugeriu que ele treinasse, o Acampamento Meio-Sangue.",
+        personalidade: "Arthur é como todo filho pródigo de um aristocrata, educado, gentil, sorridente e humilde, tudo na medida certa, mas diferente dos estereótipos aristocratas, Arthur tem um senso de justiça e igualdade, não gosta de ver pessoas mais desfavorecidas passando necessidades, gosta de ajudá-los, fazendo de tudo para proteger tais necesistados, seja socialmente, financeiramente, ou até mesmo em batalha. Tem um talento nato para a investigação, se auto denominando detetive, está sempre de olho em tudo e todos, gosta de fazer perguntas para conhecer mais as pessoas, e quando não consegue as respostas que quer, ou não consegue tanta informação, pode tratar qualquer um como suspeito ou não confiável. É um líder nato, gostando de estar a frente de qualquer situação, não que goste de dar ordens, mas sabe da sua capacidade de organização de um grupo e de uma situação, e sabe que pode liderar qualquer tipo de pessoa, ou gosta de pensar que sabe. Em batalha é um típico líder, bolando estratégias, buscando pontos fracos nos inimigos e não desperdiçando tempo em compartilhar informações com seus aliados, já que, para ele, todos são uma equipe com um único objetivo.",
+
+        moodboard: [
+          "img/arthur-mood1.jpg", "img/arthur-mood2.jpg", "img/arthur-mood3.jpg",
+          "img/arthur-mood4.jpg", "img/arthur-mood5.jpg", "img/arthur-mood6.jpg",
+          "img/arthur-mood7.jpg", "img/arthur-mood8.jpg", "img/arthur-mood9.jpg"
+        ],
+
+        tracos: { amizade: 10, rivalidade: 95, romance: 25, sexual: 60 },
+
+        ideal: ["Missões", "Combate", "Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+        pasta: "https://br.pinterest.com/pavepinheiro/arthur/",
+        galeria: [
+          { img: "https://i.pinimg.com/736x/ad/6d/0f/ad6d0f30d896cf257d9ec81503b72aaa.jpg", link: "https://br.pinterest.com/pin/1127588825502875791/" },
+          { img: "https://i.pinimg.com/736x/31/64/fa/3164fa67547700a1f1272c64466e2c99.jpg", link: "https://br.pinterest.com/pin/675188169144079618/" },
+          { img: "https://i.pinimg.com/736x/f5/5e/b8/f55eb88c7b5602ca38d1d53867263bf0.jpg", link: "https://br.pinterest.com/pin/1105493039815284019/" },
+          { img: "https://i.pinimg.com/1200x/d7/11/ec/d711ec6166421c61c9974cff5a6f14fa.jpg", link: "https://br.pinterest.com/pin/840765824228332489/" },
+          { img: "https://i.pinimg.com/1200x/cd/06/40/cd0640f0a51516e1f9a9b2840f229fed.jpg", link: "https://br.pinterest.com/pin/610448924500210922/" },
+          { img: "https://i.pinimg.com/1200x/ee/25/5e/ee255e6114acefd9d387d90490445d08.jpg", link: "https://br.pinterest.com/pin/1131388737622428053/" },
+          { img: "https://i.pinimg.com/1200x/4c/ce/08/4cce0816e925725d821c122e15b75e7d.jpg", link: "https://br.pinterest.com/pin/835347430892196900/" },
+          { img: "https://i.pinimg.com/1200x/cd/c1/bc/cdc1bc1fecbce43bfd2b9e9c75592fa0.jpg", link: "https://br.pinterest.com/pin/610448924500210920/" }
+        ]
+      }
     ]
   }
 ];

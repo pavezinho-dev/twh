@@ -308,7 +308,47 @@ const anos = [
   {
     nome: "2024",
     personagens: [
-      { id: "personagem-8", nome: "Personagem 8", nivel: 1, imagem: "img/personagem8.jpg" },
+      { id: "luiz-gabriel-perez",
+        nome: "Luís Gabriel Perez",
+        nivel: 2,
+        imagem: "img/luis.jpg",
+
+        pai: "Filho de Tritão",
+        nascimento: "12/03/2008",
+        local: "San Pedro, Belize (BLZ)",
+        alinhamento: "Neutro e Bom",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Oceanógrafo",
+        estilo: "Conjuração",
+        arma: "Livro de Oceanografia",
+
+        historia: "Nascido em San Pedro, no Belize, com vista para o Mar do Caribe. Filho de uma pescadora, sua mãe, Luísa Perez, conheceu seu pai no mar, ao salvá-lo de um naufrágio. Acabaram se apaixonando e do fruto do amor deles, nasceu Luís Gabriel Perez. Quando ainda era criança, seu pai foi para o mar em mais um dia de trabalho e nunca mais voltou, desde então ouviu muitas histórias do que poderia ter acontecido com ele, e sua paixão pelo mar foi crescendo ano após ano. Luís sempre acreditou nas histórias dos pescadores que atracavam em San Pedro, ouvindo as mais diversas histórias sobre peixes gigantescos, monstros marinhos, criaturas seduzentes com caudas de peixe e diversos outros que rodavam o Caribe e chegavam até Belize. Sempre viveu com muito pouco, sua mãe sempre viveu da pesca e o próprio Luís ajudava ela a vender o pescado no mercado da cidade. Quando a Noite Eterna chegou, Luís e sua mãe fugiram de Belize em um navio cargueiro que prometia cuidar de todos dando comida e moradia em troca de trabalho. Durante o período no navio, muitas coisas aconteceram, o capitão tratava a todos com desdém, e o trabalho era praticamente escravo, com comida escassa e com uma condição de higiene quase nula. Luís era um dos adolescentes que sofriam nas mãos do capitão, sendo obrogados a limparem os aposentos dele, e sempre encontrando objetos estranhos. Foi quando foi chamado para aqueles mesmos aposentos que limpava, que descobriu que o capitão abusava de todos os adolescentes do navio. A raiva de Luís foi tamanha que o navio começou a balançar, uma tempestade com céu limpo, o mar estava revolto e não demorou para que criaturas marinhas surgissem no convés. Peixes pulavam nos rostos dos que apoiavam o capitão, e Telquines ajudavam. Luís foi salvo por um, o capitão acabou sendo jogado no mar e a presença de Luís em um locla apropriado foi informada por uma ninfa do oceano. Luísa ficou no navio, era a nova capitã, navegando pelo Caribe da Noite Eterna, enquanto Luís ia para o Acampamento Meio-Sangue, acompanhado de monstros marinhos que sempre o obedeciam.",
+        personalidade: "Luís é um grande nerd, com hiperfoco em Oceanografia, e adora falar sobre esse tema, a ponto de que, se deixar, ele fica minutos, e até horas falando sem parar sobre o assunto. Não tem muito tato social, no sentido que não sabe como reagir em situações romanticas ou sexuais, ficando sempre tímido e sem palavras, e ele fica tímido muito rápido. Quando faz amizade com alguém, gosta de conversar com ela, sobre as paixões, no caso dele, o Oceano e Monstros Marinhos, além de gostar de jogar videogame e assistir documentários sobre o oceano junto. Luís gosta de fazer atividades junto com seus amigos, e se estiver sozinho, consegue aproveitar, mas bem menos. Em batalha prefere ficar afastado, usando do seu poder sobre os monstros marinhos para auxiliá-lo, atacando por si e o protegendo, além de sempre tentar defender seus amigos usando esses monstros, quando tá em batalha ele se acha o próprio Aquaman.",
+
+        moodboard: [
+          "img/luis-mood1.jpg", "img/luis-mood2.jpg", "img/luis-mood3.jpg",
+          "img/luis-mood4.jpg", "img/luis-mood5.jpg", "img/luis-mood6.jpg",
+          "img/luis-mood7.jpg", "img/luis-mood8.jpg", "img/luis-mood9.jpg"
+        ],
+
+        tracos: { amizade: 50, rivalidade: 45, romance: 40, sexual: 25 },
+
+        ideal: ["Eventos", "Atividades Práticas"],
+        pasta: "https://br.pinterest.com/pavepinheiro/luis/",
+        galeria: [
+          { img: "https://i.pinimg.com/1200x/ac/26/e0/ac26e04332dde0bccc7ce90fdd60c64d.jpg", link: "https://br.pinterest.com/pin/665899494902561338/" },
+          { img: "https://i.pinimg.com/736x/81/5e/ad/815ead863b8990a8e7082a1cdf95c6cc.jpg", link: "https://br.pinterest.com/pin/788130003542574948/" },
+          { img: "https://i.pinimg.com/736x/33/81/c0/3381c0a68384758668a5838379537c3b.jpg", link: "https://br.pinterest.com/pin/1127659194197227254/" },
+          { img: "https://i.pinimg.com/736x/b8/e3/b1/b8e3b1d665dd7b1222de44fead75f375.jpg", link: "https://br.pinterest.com/pin/407505466303975455/" },
+          { img: "https://i.pinimg.com/1200x/81/b8/20/81b820ac9818074c424dd0914b81b616.jpg", link: "https://br.pinterest.com/pin/616711742748356259/" },
+          { img: "https://i.pinimg.com/1200x/0b/4e/30/0b4e30ab5d341c2eb5c7ddbb798c2144.jpg", link: "https://br.pinterest.com/pin/995717798878897889/" },
+          { img: "https://i.pinimg.com/736x/0d/55/1a/0d551ab90afbdc5afa8ca76309c77209.jpg", link: "https://br.pinterest.com/pin/811703532878334569/" },
+          { img: "https://i.pinimg.com/736x/6f/cb/15/6fcb15b6d7ca1b95c7c9b1c571e16fae.jpg", link: "https://br.pinterest.com/pin/590393832425179547/" }
+        ]
+      },
       { id: "personagem-9", nome: "Personagem 9", nivel: 1, imagem: "img/personagem9.jpg" },
       { id: "personagem-10", nome: "Personagem 10", nivel: 1, imagem: "img/personagem10.jpg" },
       { id: "personagem-11", nome: "Personagem 11", nivel: 1, imagem: "img/personagem11.jpg" }

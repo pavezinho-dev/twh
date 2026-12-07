@@ -431,7 +431,47 @@ const anos = [
           { img: "https://i.pinimg.com/736x/6c/93/93/6c9393cea4c6ce8db8e6da7ce8ebd68d.jpg", link: "https://br.pinterest.com/pin/687361961932315412/" }
         ]
       },
-      { id: "personagem-11", nome: "Personagem 11", nivel: 1, imagem: "img/personagem11.jpg" }
+      { id: "maximus-gauthier",
+        nome: "Maximus Gauthier",
+        nivel: 2,
+        imagem: "img/maximus.jpg",
+
+        pai: "Filho de Ares",
+        nascimento: "31/03/2008",
+        local: "Winnipeg, Canadá (CAN)",
+        alinhamento: "Caótico e Neutro",
+
+        sexualidade: "Homossexual",
+        relacionamento: "Solteiro",
+
+        arquetipo: "Cabeça-Quente",
+        estilo: "Dane Axe",
+        arma: "Machado Grande",
+
+        historia: "Maximus é filho de um breve relacionamento que Frank e Mary Gauthier tiveram com Ares, uma decisão do casal em apimentar a relação com um homem que até então era tido como um companheiro de trabalho de Frank, em uma base militar nos arredores de Winnipeg. O breve momento que os 3 tiveram deu origem à Maximus, o filho mais velho do casal, que vieram a ter mais duas meninas anos após o nascimento de Max. O filho mais velho dos Gauthier teve uma criação um pouco conturbada; ele era visto como problemático, rebelde, principalmente aos olhos do seu pai, que o criticava a todo momento, chegando a ser agressivo. Mary sempre acobertava as agressões do pai com seu filho mais velho, acreditava que isso iria 1endireitá-lo' ou deixá-lo menos mole. O único momento em que Maximus se sentia melhor e parte de algo era quando estava com seus melhores amigos, longe da sua família, divertindo-se com Theo e Callum. Cresceram lado a lado, compartilhando momentos, principalmente os felizes, enquanto Maximus escondia os mais tristes, as agressões do seu pai sempre que ele chegava em casa com raiva ou ele fazia algo visto como errado. No início da sua adolescência, seu pai foi transferido para uma base militar em Saskatoon, e sua vida decaiu. Sem seus amigos por perto, Maximus se isolou cada vez mais; sua paciência era testada diariamente com as brigas constantes dos seus pais, sempre incluindo o comportamento de Maximus, como ele agia e como era 'mole'. Quando a Noite Eterna aconteceu, a família Gauthier se protegeu na base militar de Saskatoon, onde o próprio Maximus teve que trabalhar para ajudar seu pai. Seu treinamento era apenas o que seu pai tinha lhe obrigado a fazer: artes marciais e esportes. Na base militar, teve que aprender a pegar em armas, a atirar e a ser um militar. Por sorte, não durou muito tempo na base. Como seu pai queria que ele fosse militar, permitiu que o filho saísse em missão de reconhecimento com outros militares mais experientes. O que não esperavam era um ataque de monstros, que ocasionou a morte de vários membros do grupo de Maximus. O Gauthier conseguiu matar os monstros quase sozinho e percebeu uma oportunidade perfeita de fugir. Deixou que todos acreditassem na sua morte e fugiu para Winnipeg, onde ele sabia que tinha um posto avançado de segurança. Sozinho, Maximus saiu de Saskatoon andando, pegando carros abandonados no meio do caminho até chegar ao seu objetivo, onde não só encontrou o posto avançado, como reencontrou os seus dois melhores amigos, seu porto seguro. Com o reencontro veio a notícia: eles não eram humanos comuns, e seu objetivo não era Winnipeg, mas um acampamento em Long Island.",
+        personalidade: "Maximus é um garoto rebelde, não gosta de seguir as regras dos outros, prefere criar as próprias, chega a pisar um dos pés no anarquismo, e possui um certo desprezo pela ideia de um exército, por conta da sua relação conturbada com seu pai humano, mas se for para proteger os seus amigos, ele com certeza participaria de um. Ele é protetor, mas apenas com seus melhores amigos, o que são apenas dois, todos os outros ele não se importa muito, e se a salvação deles for um efeito colateral de ajudar seus melhores amigos, pra ele tudo bem, e se esses 'desconhecidos' morrerem, tudo bem pra ele também. Tem um pavio extremamente curto, tendo sérios problemas de raiva, se pisarem em seu calo, explode no primeiro momento, perde a razão e pode ser agressivo a depender da situação. Em batalha não mede esforços em lutar e estar de frente, usando seu machado para cortar monstros e inimigos, podendo até mesmo perder o controle de seus próprios poderes e força, precisando ser acalmado caso continue atacando um corpo morto repetidamente, o que pode acontecer com mais facilidade do que se imagina. E não se engane, por mais magricela que seja, Maximus é forte o suficiente para cortar um monstro ao meio com seu machado grande herdado de Vincent, seu meio-irmão mais velho.",
+
+        moodboard: [
+          "img/maximus-mood1.jpg", "img/maximus-mood2.jpg", "img/maximus-mood3.jpg",
+          "img/maximus-mood4.jpg", "img/maximus-mood5.jpg", "img/maximuso-mood6.jpg",
+          "img/maximus-mood7.jpg", "img/maximus-mood8.jpg", "img/maximus-mood9.jpg"
+        ],
+
+        tracos: { amizade: 10, rivalidade: 95, romance: 25, sexual: 60 },
+
+        ideal: ["Missões", "Combate", "Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+        pasta: "https://br.pinterest.com/pavepinheiro/maximus/",
+        galeria: [
+          { img: "https://i.pinimg.com/1200x/78/1a/6a/781a6ae7e0a04619306e4df8f76613c0.jpg", link: "https://br.pinterest.com/pin/949978115123053052/" },
+          { img: "https://i.pinimg.com/736x/b7/74/02/b774020ba118787637fd7c2a660d923a.jpg", link: "https://br.pinterest.com/pin/910782724687967207/" },
+          { img: "https://i.pinimg.com/736x/c3/7e/c6/c37ec601751e922ff4196c0ac468d937.jpg", link: "https://br.pinterest.com/pin/1015280309716589828/" },
+          { img: "https://i.pinimg.com/1200x/61/80/61/618061604da51ce9ee963a06957ce6ce.jpg", link: "https://br.pinterest.com/pin/1146306911420035774/" },
+          { img: "https://i.pinimg.com/736x/79/ce/03/79ce039c4457009199d2c33e92ed90c7.jpg", link: "https://br.pinterest.com/pin/1137440449689232421/" },
+          { img: "https://i.pinimg.com/736x/1d/ac/b8/1dacb8a2be0e22cb459d3ae14cab5344.jpg", link: "https://br.pinterest.com/pin/1100356121460357572/" },
+          { img: "https://i.pinimg.com/736x/c0/4f/fe/c04ffeedbf610f66bf3540d5ee0c5686.jpg", link: "https://br.pinterest.com/pin/578994095855827658/" },
+          { img: "https://i.pinimg.com/736x/0c/ac/e7/0cace7ec4d0e61f4737bbae69ca52384.jpg", link: "https://br.pinterest.com/pin/476748310588003456/" }
+        ]
+      }
     ]
   },
   {

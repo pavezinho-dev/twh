@@ -503,7 +503,7 @@ const anos = [
           "img/arthur-mood7.jpg", "img/arthur-mood8.jpg", "img/arthur-mood9.jpg"
         ],
 
-        tracos: { amizade: 10, rivalidade: 95, romance: 25, sexual: 60 },
+        tracos: { amizade: 70, rivalidade: 30, romance: 55, sexual: 55 },
 
         ideal: ["Missões", "Combate", "Eventos", "Atividades Práticas", "Atividades Remuneradas"],
         pasta: "https://br.pinterest.com/pavepinheiro/arthur/",

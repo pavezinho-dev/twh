@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Em breve - SCOUT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cinzel+Decorative:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">SCOUT<span class="lis">⚜</span></h1>
+    <p class="arquivo">THE WAY OF HEROES · CHARACTER ARCHIVE</p>
+  </header>
+
+  <main>
+    <div class="aviso">
+      <h2 id="nome">Em breve</h2>
+      <p>Esta funcionalidade ainda não está pronta. Estamos trabalhando nela e ela chega em breve.</p>
+      <br>
+      <a class="botao" href="index.html">← Voltar ao menu</a>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="ano-atual"></span> SCOUT · Todos os direitos reservados.
+  </footer>
+
+  <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+    const nome = new URLSearchParams(location.search).get("nome");
+    if (nome) {
+      document.getElementById("nome").textContent = nome + " · Em breve";
+      document.title = nome + " - Em breve";
+    }
+  </script>
+</body>
+</html>

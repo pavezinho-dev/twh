@@ -62,6 +62,16 @@
             ${pasta}
           </div>`;
       }
+          // Playlist do Spotify
+      let playlist = "";
+      const m = (p.playlist || "").match(/playlist\/([A-Za-z0-9]+)/);
+      if (m) {
+        playlist = `
+          <div class="playlist">
+            <iframe src="https://open.spotify.com/embed/playlist/${m[1]}?theme=0"
+              allow="encrypted-media; clipboard-write" loading="lazy" title="Playlist"></iframe>
+          </div>`;
+      }
     if (!p) {
       ficha.innerHTML = '<p>Personagem não encontrado. <a class="voltar" href="index.html">← Voltar</a></p>';
     } else {
@@ -109,6 +119,7 @@
             <img class="retrato" src="${p.imagem}" alt="${p.nome}">
             <div class="moodboard">${mood}</div>
             <div class="tracos">${tracos}</div>
+            ${playlist}
           </div>
 
           <div class="coluna-dir">

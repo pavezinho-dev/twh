@@ -1,5 +1,8 @@
 document.getElementById("ano-atual").textContent = new Date().getFullYear();
 
+// Cole aqui o endereço do webhook do canal privado do Discord
+const WEBHOOK = "https://discord.com/api/webhooks/1580000259034320906/LXJ28oPO4IEdofrsIUUvqbH0Gm-7MPaP9P1GCUbnQz-VUEnIEZL6a7UrHOA5WEUwuI7W";
+
 const sortear = lista => lista[Math.floor(Math.random() * lista.length)];
 
 // ===== Lista de personagens (vem do dados.js, ignora os "Personagem 12" de reserva) =====
@@ -61,15 +64,6 @@ const btnCopiar = document.getElementById("copiar");
 form.addEventListener("submit", e => {
   e.preventDefault();
 
-  const WEBHOOK = "https://discord.com/api/webhooks/1580000259034320906/LXJ28oPO4IEdofrsIUUvqbH0Gm-7MPaP9P1GCUbnQz-VUEnIEZL6a7UrHOA5WEUwuI7W";
-
-fetch(WEBHOOK, {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({ content: frase + "\n" + saidaAtividade.textContent + "\n" + saidaPlayers.textContent })
-}).catch(() => {});
-
-
   // Visitante + personagens extras
   const pessoas = [{
     player: document.getElementById("player").value.trim(),
@@ -108,6 +102,23 @@ fetch(WEBHOOK, {
   btnCopiar.textContent = "Copiar";
   resultado.hidden = false;
   resultado.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+  // Registro no Discord (não interrompe nada se falhar)
+  if (WEBHOOK.startsWith("https://discord.com/api/webhooks/")) {
+    const resumo = pessoas.map(p => p.player + " (" + p.nome + ")").join(" · ");
+    const texto = "**Novo turno gerado**\n" +
+      "Personagem(ns): " + pessoas.map(p => p.nome).join(", ") + "\n" +
+      "Player(s): " + resumo + "\n" +
+      "Turnando: " + alvo.nome + "\n" +
+      "Comunidade: " + comunidade + "\n" +
+      "Atividade: " + atividade + "\n" +
+      "Frase: " + frase;
+    fetch(WEBHOOK, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ content: texto.slice(0, 1900) })
+    }).catch(() => {});
+  }
 });
 
 btnCopiar.onclick = () => {

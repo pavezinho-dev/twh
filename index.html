@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCOUT - TWH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cinzel+Decorative:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">SCOUT<span class="lis">⚜</span></h1>
+    <p class="arquivo">THE WAY OF HEROES · CHARACTER ARCHIVE</p>
+    <div class="divisor"><span>⚜</span></div>
+    <p class="subtitulo">Personagens do player SCOUT para o RPG TWH - The Way of Heroes</p>
+  </header>
+
+  <main>
+    <div class="botoes">
+      <a class="botao principal" href="personagens.html">Personagens</a>
+
+      <button class="botao" id="btn-sobre" type="button" aria-expanded="false">Sobre</button>
+      <div class="sobre-texto" id="sobre-texto">
+        Este site é um arquivo de personagens do player SCOUT para o RPG TWH - The Way of Heroes. Ele serve para que os visitantes interessados possam conhecer mais os personagens, ler suas fichas completas e escolher um para interagir junto.
+      </div>
+
+      <a class="botao" href="https://discord.com/users/425395525748260864" target="_blank" rel="noopener">Contato</a>
+      <a class="botao" href="em-breve.html?nome=Mapa%20Interativo">Mapa Interativo</a>
+      <a class="botao" href="em-breve.html?nome=Gerador%20de%20Prompt">Gerador de Prompt</a>
+    </div>
+
+    <div class="player">
+      <h3>PLAYLIST</h3>
+      <iframe src="https://open.spotify.com/embed/playlist/5dhBDambvanbH6ngPCwS3a?theme=0"
+        allow="encrypted-media; clipboard-write" loading="lazy" title="Playlist"></iframe>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="ano-atual"></span> SCOUT · Todos os direitos reservados.
+  </footer>
+
+  <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+
+    const btn = document.getElementById("btn-sobre");
+    const texto = document.getElementById("sobre-texto");
+    btn.onclick = () => {
+      const aberto = texto.classList.toggle("aberto");
+      btn.setAttribute("aria-expanded", aberto);
+    };
+  </script>
+</body>
+</html>

@@ -169,7 +169,7 @@
 .playlist {
   position: relative;
   flex: 1;              /* ocupa o espaço que sobrar na coluna */
-  min-height: 232px;    /* altura mínima, para não ficar achatada */
+  min-height: 352px;    /* altura mínima, para não ficar achatada */
 }
 .playlist iframe {
   position: absolute;

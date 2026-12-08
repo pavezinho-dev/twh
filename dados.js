@@ -32,6 +32,7 @@ const anos = [
         tracos: { amizade: 50, rivalidade: 85, romance: 10, sexual: 90 },
 
         ideal: ["Combate", "Missões", "Resgates", "Atividades Práticas"],
+        playlist: "https://open.spotify.com/playlist/300gN2XNuk8CxYK8yJqnk3?si=2578ea37f5114ab9",
         pasta: "https://br.pinterest.com/pavepinheiro/first/",
         galeria: [
           { img: "https://i.pinimg.com/736x/bc/b0/38/bcb038d1bdd9c14b80139563b9f93141.jpg", link: "https://br.pinterest.com/pin/168040629842639014/" },
@@ -80,6 +81,7 @@ const anos = [
         tracos: { amizade: 90, rivalidade: 50, romance: 50, sexual: 35 },
 
         ideal: ["Suporte", "Missões", "Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+        playlist: "https://open.spotify.com/playlist/56AD7bZVF6FEd9I7OpFmiC?si=39808837801a42a8",
         pasta: "https://br.pinterest.com/pavepinheiro/chae-won/",
         galeria: [
           { img: "https://i.pinimg.com/736x/c3/e8/b0/c3e8b0767795aa0d70c4cc2d48f57d44.jpg", link: "https://br.pinterest.com/pin/937311741210969830/" },
@@ -121,6 +123,7 @@ const anos = [
         tracos: { amizade: 100, rivalidade: 25, romance: 40, sexual: 80 },
 
         ideal: ["Eventos", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+        playlist: "https://open.spotify.com/playlist/0UQYv6XPhn8TCCgNsdeZoa?si=c7054aa058804a16",
         pasta: "https://br.pinterest.com/pavepinheiro/liam/",
         galeria: [
           { img: "https://i.pinimg.com/736x/74/39/40/743940095ec6f4b503072012f094f04e.jpg", link: "https://br.pinterest.com/pin/1059260774918572997/" },
@@ -162,6 +165,7 @@ const anos = [
         tracos: { amizade: 20, rivalidade: 35, romance: 30, sexual: 15 },
 
         ideal: ["Suporte", "Eventos", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+       playlist: "https://open.spotify.com/playlist/3tJmczdJWNkZ52W5w6rgVu?si=5dc7eb575f5e415a",
         pasta: "https://br.pinterest.com/pavepinheiro/eduardo/",
         galeria: [
           { img: "https://i.pinimg.com/736x/be/82/0c/be820c68db4a8838a4e653953d092b99.jpg", link: "https://br.pinterest.com/pin/1059260774915605552/" },
@@ -209,6 +213,7 @@ const anos = [
         tracos: { amizade: 25, rivalidade: 90, romance: 50, sexual: 65 },
 
         ideal: ["Eventos", "Atividades Remuneradas", "Aleatório"],
+       playlist: "https://open.spotify.com/playlist/5ZDdD0RHJzIMU6z6IIeMcp?si=82dce2f753f045cf",
         pasta: "https://br.pinterest.com/pavepinheiro/adrian/",
         galeria: [
           { img: "https://i.pinimg.com/1200x/1c/f0/6a/1cf06a5d8d468472d5b5098baa8cbe1f.jpg", link: "https://br.pinterest.com/pin/687924911878952919/" },
@@ -250,6 +255,7 @@ const anos = [
         tracos: { amizade: 30, rivalidade: 10, romance: 50, sexual: 45 },
 
         ideal: ["Suporte", "Eventos", "Atividades Práticas", "Aleatório"],
+       playlist: "https://open.spotify.com/playlist/5ohBX8JhOsMZybu0Qnm87P?si=7fb48191c3ca4eab",
         pasta: "https://br.pinterest.com/pavepinheiro/hafiz/",
         galeria: [
           { img: "https://i.pinimg.com/1200x/de/59/4b/de594b77ae49f6e1b90d9dc9a7c8cc72.jpg", link: "https://br.pinterest.com/pin/611997036858413487/" },
@@ -291,6 +297,7 @@ const anos = [
         tracos: { amizade: 100, rivalidade: 10, romance: 70, sexual: 65 },
 
         ideal: ["Combate", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+       playlist: "https://open.spotify.com/playlist/16tkibJf47onPt9zoLcX8E?si=8f4d418b7b3f42e0",
         pasta: "https://br.pinterest.com/pavepinheiro/li/",
         galeria: [
           { img: "https://i.pinimg.com/736x/f3/e0/c2/f3e0c266f53fdf7ea2e939a3a4f9bbea.jpg", link: "https://br.pinterest.com/pin/856458054157688177/" },
@@ -337,6 +344,7 @@ const anos = [
         tracos: { amizade: 50, rivalidade: 45, romance: 40, sexual: 25 },
 
         ideal: ["Eventos", "Atividades Práticas"],
+       playlist: "https://open.spotify.com/playlist/1XMNPEkSnUQmKyDVXHVwtO?si=69855500ac824c2e",
         pasta: "https://br.pinterest.com/pavepinheiro/luis/",
         galeria: [
           { img: "https://i.pinimg.com/1200x/ac/26/e0/ac26e04332dde0bccc7ce90fdd60c64d.jpg", link: "https://br.pinterest.com/pin/665899494902561338/" },
@@ -378,6 +386,7 @@ const anos = [
         tracos: { amizade: 80, rivalidade: 10, romance: 90, sexual: 50 },
 
         ideal: ["Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+       playlist: "https://open.spotify.com/playlist/5KmJ1nBSGactQi3GqFh7k6?si=57784fc85dc241b0",
         pasta: "https://br.pinterest.com/pavepinheiro/eun-hye/",
         galeria: [
           { img: "https://i.pinimg.com/736x/8d/53/83/8d53839c382e80ada5c679ef5a4e767f.jpg", link: "https://br.pinterest.com/pin/1059260774905094279/" },
@@ -419,6 +428,7 @@ const anos = [
         tracos: { amizade: 85, rivalidade: 50, romance: 55, sexual: 75 },
 
         ideal: ["Missções", "Eventos", "Atividades Práticas", "Atividades Remuneradas", "Aleatório"],
+       playlist: "https://open.spotify.com/playlist/7pJHVUXcodNWMclIifqDFF?si=63a5da5c01c546ac",
         pasta: "https://br.pinterest.com/pavepinheiro/ícaro/",
         galeria: [
           { img: "https://i.pinimg.com/736x/9a/cc/ed/9acced4876a38e692de4b3e769e4f38b.jpg", link: "https://br.pinterest.com/pin/985373593490549140/" },
@@ -460,6 +470,7 @@ const anos = [
         tracos: { amizade: 10, rivalidade: 95, romance: 25, sexual: 60 },
 
         ideal: ["Missões", "Combate", "Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+       playlist: "https://open.spotify.com/playlist/35OKNlhEHyh0Ge33MuwxM6?si=26d10a51d32f453f",
         pasta: "https://br.pinterest.com/pavepinheiro/maximus/",
         galeria: [
           { img: "https://i.pinimg.com/1200x/78/1a/6a/781a6ae7e0a04619306e4df8f76613c0.jpg", link: "https://br.pinterest.com/pin/949978115123053052/" },
@@ -506,6 +517,7 @@ const anos = [
         tracos: { amizade: 70, rivalidade: 30, romance: 55, sexual: 55 },
 
         ideal: ["Missões", "Combate", "Eventos", "Atividades Práticas", "Atividades Remuneradas"],
+       playlist: "https://open.spotify.com/playlist/54kq1vAncqRQQI4tsdlIOJ?si=0eeaf070c05c4f92",
         pasta: "https://br.pinterest.com/pavepinheiro/arthur/",
         galeria: [
           { img: "https://i.pinimg.com/736x/ad/6d/0f/ad6d0f30d896cf257d9ec81503b72aaa.jpg", link: "https://br.pinterest.com/pin/1127588825502875791/" },

@@ -27,14 +27,6 @@ const iso3 = {
   "704": "VNM", "084": "BLZ", "275": "PSE", "700": "PSE"
 };
 
-// Nomes em português. Se quiser mais, acrescente linhas como DEU: "Alemanha",
-const nomePt = {
-  THA: "Tailândia", KOR: "Coreia do Sul", PRK: "Coreia do Norte",
-  USA: "Estados Unidos", PHL: "Filipinas", ESP: "Espanha",
-  SGP: "Singapura", CHN: "China", BLZ: "Belize", BRA: "Brasil",
-  CAN: "Canadá", BEL: "Bélgica"
-};
-
 // ===== Personagens do dados.js (ignora os de reserva) =====
 const lista = [];
 anos.forEach(a => a.personagens.forEach(p => {

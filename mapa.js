@@ -8,6 +8,26 @@ const janela = document.getElementById("janela");
 const corpo = document.getElementById("janela-corpo");
 const carregando = document.getElementById("carregando");
 
+// Tabela de conversão: o mapa identifica os países pelo código numérico,
+// e as fichas usam o código de três letras.
+const iso3 = {
+  "032": "ARG", "036": "AUS", "040": "AUT", "056": "BEL", "076": "BRA",
+  "124": "CAN", "152": "CHL", "156": "CHN", "170": "COL", "180": "COD",
+  "208": "DNK", "214": "DOM", "218": "ECU", "818": "EGY", "724": "ESP",
+  "246": "FIN", "250": "FRA", "826": "GBR", "276": "DEU", "300": "GRC",
+  "320": "GTM", "328": "GUY", "340": "HND", "348": "HUN", "356": "IND",
+  "360": "IDN", "372": "IRL", "364": "IRN", "368": "IRQ", "376": "ISR",
+  "380": "ITA", "388": "JAM", "392": "JPN", "410": "KOR", "408": "PRK",
+  "414": "KWT", "422": "LBN", "440": "LTU", "442": "LUX", "484": "MEX",
+  "458": "MYS", "566": "NGA", "528": "NLD", "578": "NOR", "554": "NZL",
+  "512": "OMN", "586": "PAK", "591": "PAN", "600": "PRY", "604": "PER",
+  "608": "PHL", "616": "POL", "620": "PRT", "630": "PRI", "642": "ROU",
+  "643": "RUS", "682": "SAU", "702": "SGP", "705": "SVN", "703": "SVK",
+  "710": "ZAF", "724": "ESP", "752": "SWE", "756": "CHE", "764": "THA",
+  "792": "TUR", "158": "TWN", "804": "UKR", "840": "USA", "858": "URY",
+  "862": "VEN", "704": "VNM", "084": "BLZ", "275": "PSE", "700": "PSE"
+};
+
 // ===== Personagens do dados.js (ignora os de reserva) =====
 const lista = [];
 anos.forEach(a => a.personagens.forEach(p => {
@@ -17,13 +37,6 @@ anos.forEach(a => a.personagens.forEach(p => {
 }));
 const porPais = {};
 lista.forEach(p => { if (p.codigo) (porPais[p.codigo] = porPais[p.codigo] || []).push(p); });
-
-// Nomes em português para os países que têm personagem
-const nomePt = {
-  THA: "Tailândia", KOR: "Coreia do Sul", USA: "Estados Unidos", PHL: "Filipinas",
-  ESP: "Espanha", SGP: "Singapura", CHN: "China", BLZ: "Belize",
-  PRK: "Coreia do Norte", BRA: "Brasil", CAN: "Canadá", BEL: "Bélgica"
-};
 
 // Carrega as ferramentas de projeção do d3 (mantém a biblioteca principal pequena)
 function carregarGeo() {
@@ -66,7 +79,7 @@ function desenhar(mundo) {
   g.selectAll("path")
     .data(geojson.features)
     .join("path")
-    .attr("class", d => "pais" + (porPais[d.id] ? " tem" : ""))
+    .attr("class", d => "pais" + (porPais[iso3[d.id]] ? " tem" : ""))
     .attr("d", caminho)
     .on("click", (evento, d) => abrirJanela(d, caminho));
 
@@ -94,8 +107,9 @@ function desenhar(mundo) {
 // ===== Janela que abre ao lado do país =====
 function abrirJanela(d, caminho) {
   const [cx, cy] = caminho.centroid(d);
-  const nome = nomePt[d.id] || d.properties.name || "País";
-  const gente = porPais[d.id] || [];
+  const codigo = iso3[d.id];
+  const nome = nomePt[codigo] || d.properties.name || "País";
+  const gente = porPais[codigo] || [];
 
   let html = "<h3>" + nome + "</h3>";
   if (!gente.length) {

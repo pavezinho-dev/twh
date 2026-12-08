@@ -19,7 +19,7 @@
   display: grid;
   grid-template-columns: 280px 1fr;
   gap: 28px;
-  align-items: start;
+  align-items: stretch;
 }
 .coluna-esq { display: flex; flex-direction: column; gap: 20px; }
 
@@ -164,3 +164,19 @@
 @media (max-width: 700px) {
   .galeria-grade { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ===== Playlist do Spotify ===== */
+.playlist {
+  position: relative;
+  flex: 1;              /* ocupa o espaço que sobrar na coluna */
+  min-height: 232px;    /* altura mínima, para não ficar achatada */
+}
+.playlist iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+

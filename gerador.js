@@ -61,6 +61,15 @@ const btnCopiar = document.getElementById("copiar");
 form.addEventListener("submit", e => {
   e.preventDefault();
 
+  const WEBHOOK = "https://discord.com/api/webhooks/1580000259034320906/LXJ28oPO4IEdofrsIUUvqbH0Gm-7MPaP9P1GCUbnQz-VUEnIEZL6a7UrHOA5WEUwuI7W";
+
+fetch(WEBHOOK, {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ content: frase + "\n" + saidaAtividade.textContent + "\n" + saidaPlayers.textContent })
+}).catch(() => {});
+
+
   // Visitante + personagens extras
   const pessoas = [{
     player: document.getElementById("player").value.trim(),

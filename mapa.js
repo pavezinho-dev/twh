@@ -8,8 +8,7 @@ const janela = document.getElementById("janela");
 const corpo = document.getElementById("janela-corpo");
 const carregando = document.getElementById("carregando");
 
-// Tabela de conversão: o mapa identifica os países pelo código numérico,
-// e as fichas usam o código de três letras.
+// O mapa identifica cada país por um código numérico; as fichas usam o de 3 letras.
 const iso3 = {
   "032": "ARG", "036": "AUS", "040": "AUT", "056": "BEL", "076": "BRA",
   "124": "CAN", "152": "CHL", "156": "CHN", "170": "COL", "180": "COD",
@@ -23,22 +22,35 @@ const iso3 = {
   "512": "OMN", "586": "PAK", "591": "PAN", "600": "PRY", "604": "PER",
   "608": "PHL", "616": "POL", "620": "PRT", "630": "PRI", "642": "ROU",
   "643": "RUS", "682": "SAU", "702": "SGP", "705": "SVN", "703": "SVK",
-  "710": "ZAF", "724": "ESP", "752": "SWE", "756": "CHE", "764": "THA",
-  "792": "TUR", "158": "TWN", "804": "UKR", "840": "USA", "858": "URY",
-  "862": "VEN", "704": "VNM", "084": "BLZ", "275": "PSE", "700": "PSE"
+  "710": "ZAF", "752": "SWE", "756": "CHE", "764": "THA", "792": "TUR",
+  "158": "TWN", "804": "UKR", "840": "USA", "858": "URY", "862": "VEN",
+  "704": "VNM", "084": "BLZ", "275": "PSE", "700": "PSE"
+};
+
+// Nomes em português. Se quiser mais, acrescente linhas como DEU: "Alemanha",
+const nomePt = {
+  THA: "Tailândia", KOR: "Coreia do Sul", PRK: "Coreia do Norte",
+  USA: "Estados Unidos", PHL: "Filipinas", ESP: "Espanha",
+  SGP: "Singapura", CHN: "China", BLZ: "Belize", BRA: "Brasil",
+  CAN: "Canadá", BEL: "Bélgica"
 };
 
 // ===== Personagens do dados.js (ignora os de reserva) =====
 const lista = [];
 anos.forEach(a => a.personagens.forEach(p => {
   if (/^Personagem \d+$/.test(p.nome)) return;
-  const m = (p.local || "").match(/\(([A-Z]{3})\)/);
-  lista.push({ ...p, codigo: m ? m[1] : null });
+  const m = (p.local || "").match(/\(([A-Za-z]{3})\)/);
+  lista.push({ ...p, codigo: m ? m[1].toUpperCase() : null });
 }));
 const porPais = {};
 lista.forEach(p => { if (p.codigo) (porPais[p.codigo] = porPais[p.codigo] || []).push(p); });
 
-// Carrega as ferramentas de projeção do d3 (mantém a biblioteca principal pequena)
+function codigoDe(d) {
+  const bruto = (d.id || d.properties.id || "").toString();
+  const chave = bruto.padStart(3, "0");
+  return iso3[chave] || null;
+}
+
 function carregarGeo() {
   return new Promise((ok, erro) => {
     if (window.d3 && window.d3.geoNaturalEarth1) return ok();
@@ -79,11 +91,10 @@ function desenhar(mundo) {
   g.selectAll("path")
     .data(geojson.features)
     .join("path")
-    .attr("class", d => "pais" + (porPais[iso3[d.id]] ? " tem" : ""))
+    .attr("class", d => "pais" + (porPais[codigoDe(d)] ? " tem" : ""))
     .attr("d", caminho)
-    .on("click", (evento, d) => abrirJanela(d, caminho));
+    .on("click", (evento, d) => abrirJanela(evento, d, caminho));
 
-  // ===== Zoom e arrasto =====
   const zoom = d3.zoom()
     .scaleExtent([1, 12])
     .on("zoom", evento => {
@@ -105,9 +116,9 @@ function desenhar(mundo) {
 }
 
 // ===== Janela que abre ao lado do país =====
-function abrirJanela(d, caminho) {
+function abrirJanela(evento, d, caminho) {
   const [cx, cy] = caminho.centroid(d);
-  const codigo = iso3[d.id];
+  const codigo = codigoDe(d);
   const nome = nomePt[codigo] || d.properties.name || "País";
   const gente = porPais[codigo] || [];
 
@@ -130,12 +141,18 @@ function abrirJanela(d, caminho) {
   html += '<button type="button" class="fechar" id="fechar-janela">✕</button>';
   corpo.innerHTML = html;
 
-  // Posição do país na tela: o SVG usa viewBox, então converte para pixels reais
+  // Converte a posição do país para pixels reais da tela
   const caixaRect = caixa.getBoundingClientRect();
-  const svgRect = caixa.querySelector("svg").getBoundingClientRect();
-  const escala = svgRect.width / caixa.querySelector("svg").viewBox.baseVal.width;
-  const x = svgRect.left - caixaRect.left + cx * escala;
-  const y = svgRect.top - caixaRect.top + cy * escala;
+  const svgEl = caixa.querySelector("svg");
+  const svgRect = svgEl.getBoundingClientRect();
+  const vb = svgEl.viewBox.baseVal;
+  const escala = vb && vb.width ? svgRect.width / vb.width : 1;
+  const transformacao = d3.zoomTransform(svgEl);
+  const px = transformacao.applyX(cx) * escala;
+  const py = transformacao.applyY(cy) * escala;
+
+  const x = svgRect.left - caixaRect.left + px;
+  const y = svgRect.top - caixaRect.top + py;
 
   janela.hidden = false;
   const larguraJ = janela.offsetWidth;

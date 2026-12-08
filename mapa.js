@@ -48,7 +48,7 @@ Promise.all([
 });
 
 function desenhar(mundo) {
-  const geojson = topojsonFeature(mundo);
+  const geojson = topojson.feature(mundo, mundo.objects.countries);
 
   const largura = caixa.clientWidth || 800;
   const altura = caixa.clientHeight || 460;
@@ -88,37 +88,6 @@ function desenhar(mundo) {
   document.getElementById("reset").onclick = () => {
     svg.transition().call(zoom.transform, d3.zoomIdentity);
     esconderJanela();
-  };
-}
-
-// Converte o TopoJSON em GeoJSON, sem depender da biblioteca topojson-client
-function topojsonFeature(mundo) {
-  const features = [];
-  Object.values(mundo.objects).forEach(obj => {
-    if (obj.type === "GeometryCollection") obj.geometries.forEach(x => features.push(paraFeature(mundo, x)));
-  });
-  return { type: "FeatureCollection", features };
-}
-
-function paraFeature(mundo, geo) {
-  const anel = a => {
-    const pontos = [];
-    a.forEach(i => {
-      const arco = i < 0 ? mundo.arcs[~i].slice().reverse() : mundo.arcs[i];
-      arco.forEach(([x, y]) => pontos.push([
-        x * mundo.transform.scale[0] + mundo.transform.translate[0],
-        y * mundo.transform.scale[1] + mundo.transform.translate[1]
-      ]));
-    });
-    return pontos;
-  };
-  const multi = geo.type === "MultiPolygon";
-  const coords = multi ? geo.arcs.map(pol => pol.map(anel)) : geo.arcs.map(anel);
-  return {
-    type: "Feature",
-    id: geo.id,
-    properties: geo.properties || {},
-    geometry: { type: multi ? "MultiPolygon" : "Polygon", coordinates: coords }
   };
 }
 

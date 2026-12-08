@@ -26,6 +26,13 @@ const iso3 = {
   "158": "TWN", "804": "UKR", "840": "USA", "858": "URY", "862": "VEN",
   "704": "VNM", "084": "BLZ", "275": "PSE", "700": "PSE"
 };
+// Nomes em português. Se quiser mais, acrescente linhas como DEU: "Alemanha",
+const nomePt = {
+  THA: "Tailândia", KOR: "Coreia do Sul", PRK: "Coreia do Norte",
+  USA: "Estados Unidos", PHL: "Filipinas", ESP: "Espanha",
+  SGP: "Singapura", CHN: "China", BLZ: "Belize", BRA: "Brasil",
+  CAN: "Canadá", BEL: "Bélgica"
+};
 
 // ===== Personagens do dados.js (ignora os de reserva) =====
 const lista = [];

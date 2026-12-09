@@ -307,7 +307,8 @@ const anos = [
           { img: "https://i.pinimg.com/736x/f6/26/71/f626711141123e43184d1e7843c91b65.jpg", link: "https://br.pinterest.com/pin/624733779603438350/" },
           { img: "https://i.pinimg.com/1200x/53/d8/fa/53d8fa2a212516a663a6301b3097864b.jpg", link: "https://br.pinterest.com/pin/421016265183775883/" },
           { img: "https://i.pinimg.com/1200x/90/f9/20/90f920b168021340f1a2e6deb1dc598f.jpg", link: "https://br.pinterest.com/pin/784048616399545742/" },
-          { img: "https://i.pinimg.com/736x/fe/84/99/fe84993e9cd750e891266f0d0f2ea478.jpg", link: "https://br.pinterest.com/pin/680043612531142414/" }
+          { img: "https://i.pinimg.com/736x/fe/84/99/fe84993e9cd750e891266f0d0f2ea478.jpg", link: "https://br.pinterest.com/pin/680043612531142414/" },
+          { img: "https://i.pinimg.com/1200x/cb/72/72/cb72723b874ca0354981b4eb472b3927.jpg", link: "https://br.pinterest.com/pin/1104085664945681692/" }
         ]
       }
     ]

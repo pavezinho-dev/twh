@@ -355,7 +355,8 @@ const anos = [
           { img: "https://i.pinimg.com/1200x/81/b8/20/81b820ac9818074c424dd0914b81b616.jpg", link: "https://br.pinterest.com/pin/616711742748356259/" },
           { img: "https://i.pinimg.com/1200x/0b/4e/30/0b4e30ab5d341c2eb5c7ddbb798c2144.jpg", link: "https://br.pinterest.com/pin/995717798878897889/" },
           { img: "https://i.pinimg.com/736x/0d/55/1a/0d551ab90afbdc5afa8ca76309c77209.jpg", link: "https://br.pinterest.com/pin/811703532878334569/" },
-          { img: "https://i.pinimg.com/736x/6f/cb/15/6fcb15b6d7ca1b95c7c9b1c571e16fae.jpg", link: "https://br.pinterest.com/pin/590393832425179547/" }
+          { img: "https://i.pinimg.com/736x/6f/cb/15/6fcb15b6d7ca1b95c7c9b1c571e16fae.jpg", link: "https://br.pinterest.com/pin/590393832425179547/" },
+          { img: "https://i.pinimg.com/736x/b9/82/ef/b982efe722d82432da29260b960230e2.jpg", link: "https://br.pinterest.com/pin/1059049668648383124/" }
         ]
       },
       { id: "ri-eun-hye",

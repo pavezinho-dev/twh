@@ -1,7 +1,7 @@
 document.getElementById("ano-atual").textContent = new Date().getFullYear();
 
 // Cole aqui o endereço do webhook do canal privado do Discord
-const WEBHOOK = "https://discord.com/api/webhooks/1580000259034320906/LXJ28oPO4IEdofrsIUUvqbH0Gm-7MPaP9P1GCUbnQz-VUEnIEZL6a7UrHOA5WEUwuI7W";
+const WEBHOOK = "IT'S NOT A NEW WEBHOOK FUCK OFF";
 
 const sortear = lista => lista[Math.floor(Math.random() * lista.length)];
 
